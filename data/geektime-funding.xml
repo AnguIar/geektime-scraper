@@ -12,7 +12,7 @@
 	<atom:link href="https://www.geektime.co.il/category/funding/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.geektime.co.il/category/funding/</link>
 	<description>גיקטיים - אתר הטכנולוגיה וההייטק של ישראל</description>
-	<lastBuildDate>Fri, 04 Dec 2026 14:59:59 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 08 Dec 2026 10:20:42 +0000</lastBuildDate>
 	<language>he-IL</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,207 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>חצי שנה אחרי שנחשף: A Security רוכש סטארטאפ ישראלי</title>
+		<link>https://www.geektime.co.il/a-security-acquires-kritt-ai-vulnerability-research/</link>
+					<comments>https://www.geektime.co.il/a-security-acquires-kritt-ai-vulnerability-research/#respond</comments>
+		
+		<dc:creator><![CDATA[יניב אביטל]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 09:12:23 +0000</pubDate>
+				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
+		<category><![CDATA[סטארטאפ והון סיכון]]></category>
+		<category><![CDATA[Kritt]]></category>
+		<category><![CDATA[A Security]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[סייבר]]></category>
+		<category><![CDATA[אקזיט]]></category>
+		<guid isPermaLink="false">https://www.geektime.co.il/?p=597463</guid>
+
+					<description><![CDATA[<p>חברת הסייבר הישראלית A Security, שיצאה מ-Stealth רק ביוני האחרון, מודיעה על רכישת Kritt. סכום העסקה לא פורסם רשמית, אך מוערך במיליוני דולרים בודדים במזומן ובמניות בעסקת acquihire. הטכנולוגיה של Kritt נועדה לפתור בעיה מוכרת בעולמות אבטחת המידע: כלי AI יודעים למצוא המון חולשות בקוד מקור ובקוד בינארי, אבל מציפים את צוותי האבטחה ב-False positives, [&#8230;]</p>
+<p>The post <a href="https://www.geektime.co.il/a-security-acquires-kritt-ai-vulnerability-research/">חצי שנה אחרי שנחשף: A Security רוכש סטארטאפ ישראלי</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div id="attachment_585275" style="width: 1034px" class="wp-caption aligncenter"><img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-585275" class="size-large wp-image-585275" src="https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1024x592.jpg" alt="" width="1024" height="592" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1024x592.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-300x174.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-768x444.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1536x889.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-793x459.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security.jpg 2000w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-585275" class="wp-caption-text">הצוות של A Security. צילום: ליהב טרודלר</p></div>
+<p>חברת הסייבר הישראלית <a href="https://www.geektime.co.il/tag/a-security/">A Security</a>, <a href="https://www.geektime.co.il/meet-a-security-out-of-stealth/">שיצאה מ-Stealth רק ביוני האחרון</a>, מודיעה על רכישת <a href="https://www.geektime.co.il/tag/kritt/">Kritt</a>. סכום העסקה לא פורסם רשמית, אך מוערך במיליוני דולרים בודדים במזומן ובמניות בעסקת acquihire.</p>
+<p>הטכנולוגיה של Kritt נועדה לפתור בעיה מוכרת בעולמות אבטחת המידע: כלי AI יודעים למצוא המון חולשות בקוד מקור ובקוד בינארי, אבל מציפים את צוותי האבטחה ב-False positives, כלומר התראות שווא. במקום להריץ מודל בודד על הקוד, הפלטפורמה של Kritt מפרקת את מחקר החולשות למשימות קטנות ומפעילה במקביל סוכני AI לביצוען. בסיום התהליך המערכת מציגה POC לניצול החולשה ומפיקה דוח מפורט לתיקון.</p>
+<div id="attachment_597479" style="width: 1034px" class="wp-caption aligncenter"><img decoding="async" aria-describedby="caption-attachment-597479" class="size-large wp-image-597479" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-1024x683.jpeg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-1024x683.jpeg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-300x200.jpeg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-768x512.jpeg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-1536x1025.jpeg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-398x265.jpeg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-793x529.jpeg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt.jpeg 1619w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597479" class="wp-caption-text">תמונה: אבישג שאר-ישוב</p></div>
+<p>המערכת של Kritt מתבססת על המודלים המובילים בשוק, בהם Claude, GPT ו-Gemini, לצד כלים ייעודיים להרצת סוכנים כמו Claude Code ו-Codex של OpenAI. &quot;המערכת כוללת סוכנים ונועדה למצוא מקומות רגישים, לבדוק flows שיכולים להוביל אליהם ועוד, כשהיא מפרקת כל בחינה כזאת למשימות קטנות שאפשר לוודא בצורה אוטומטית&quot;, <a href="https://www.geektime.co.il/kritt-ai-finds-major-security-lapses-for-major-bounties/">הסביר לנו בעבר הראל רום</a>, מנכ&quot;ל ומייסד שותף ב-Kritt. לדבריו, בכל בדיקה של פלטפורמה או פרויקט בלוקצ'יין הם מריצים את המערכת על כל מודל בנפרד, משום שלכל אחד יתרונות שונים: &quot;ג'מיני נוטה למצוא דברים יותר מסובכים, אבל קודקס יותר מדייק, למשל&quot;.</p>
+<p>הרכישה מתבצעת על רקע השימוש הגובר של תוקפים במודלי AI כדי לשרשר חולשות ולהתחיל מתקפות תוך דקות מרגע הגילוי. &quot;השילוב של A Security עם יכולות המחקר ואימות היתכנות הניצול של Kritt מאפשר לצוותי אבטחה לזהות ולתעדף חקירות, ולהציף את אלו שמהוות את הסיכון הגדול ביותר לעסק&quot;, מסר יובל יצחקוב, מייסד שותף ו-CTO ב-A Security. גבריאל בלקו, מייסד שותף ו-CTO ב-Kritt, הוסיף כי &quot;התוקפים מקצרים את חלון הניצול, וצוותי האבטחה זקוקים ליותר, כדי להגן על הסביבות שעליהן הם מופקדים&quot;.</p>
+<p>Kritt הוקמה באוקטובר 2025 על ידי רום ובלקו, ופעלה מאז במימון עצמי ללא גיוס הון חיצוני. לדברי החברה, הטכנולוגיה שלה סייעה למנוע נזקי סייבר פוטנציאליים של מעל 500 מיליון דולר. עם השלמת העסקה יצטרף בלקו לתפקיד בכיר בצוות המחקר של A Security, שהוקמה ב-2025 על ידי יוסי תורתי, עומר גל ויובל יצחקוב וגייסה עד היום 37 מיליון דולר.</p>
+<p>The post <a href="https://www.geektime.co.il/a-security-acquires-kritt-ai-vulnerability-research/">חצי שנה אחרי שנחשף: A Security רוכש סטארטאפ ישראלי</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.geektime.co.il/a-security-acquires-kritt-ai-vulnerability-research/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>4 מיליון דולר מכירות בלי איש מכירות אחד: Apptor AI נחשף ומגייס 7 מיליון דולר</title>
+		<link>https://www.geektime.co.il/apptor-ai-raises-7m-seed/</link>
+					<comments>https://www.geektime.co.il/apptor-ai-raises-7m-seed/#comments</comments>
+		
+		<dc:creator><![CDATA[יניב אביטל]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 07:01:47 +0000</pubDate>
+				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
+		<category><![CDATA[כללי]]></category>
+		<category><![CDATA[סטארטאפ והון סיכון]]></category>
+		<category><![CDATA[אפטור]]></category>
+		<category><![CDATA[Mosaic Ventures]]></category>
+		<category><![CDATA[יואב שפרינגר]]></category>
+		<category><![CDATA[גלעד עזרא]]></category>
+		<category><![CDATA[Apptor]]></category>
+		<category><![CDATA[סטארטאפ]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[גיוס הון]]></category>
+		<guid isPermaLink="false">https://www.geektime.co.il/?p=597436</guid>
+
+					<description><![CDATA[<p>כדי לנהל קשרים עם הלקוחות שלהן, חברות מחזיקות היום ערימה של מערכות נפרדות שלא ממש מדברות אחת עם השנייה &#8211; אחת לניהול הדאטה, כלומר CDP, אחת לבנייה של user journeys, אחת לשליחת מיילים והודעות כמו Klaviyo או Braze, ולאחרונה גם תוספי AI לכתיבת טקסטים או מודעות פרסומת. התוצאה היא צוותים ששורפים זמן על הגדרת חוקים [&#8230;]</p>
+<p>The post <a href="https://www.geektime.co.il/apptor-ai-raises-7m-seed/">4 מיליון דולר מכירות בלי איש מכירות אחד: Apptor AI נחשף ומגייס 7 מיליון דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div id="attachment_597439" style="width: 1034px" class="wp-caption aligncenter"><img decoding="async" aria-describedby="caption-attachment-597439" class="size-large wp-image-597439" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-1024x629.jpg" alt="" width="1024" height="629" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-1024x629.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-300x184.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-768x472.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-1536x944.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-793x487.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo.jpg 1758w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597439" class="wp-caption-text">צוות Apptor. תמונה: Apptor</p></div>
+<p>כדי לנהל קשרים עם הלקוחות שלהן, חברות מחזיקות היום ערימה של מערכות נפרדות שלא ממש מדברות אחת עם השנייה &#8211; אחת לניהול הדאטה, כלומר CDP, אחת לבנייה של user journeys, אחת לשליחת מיילים והודעות כמו Klaviyo או Braze, ולאחרונה גם תוספי AI לכתיבת טקסטים או מודעות פרסומת. התוצאה היא צוותים ששורפים זמן על הגדרת חוקים וסגמנטים ידניים, ובסוף הלקוח מקבל מסר גנרי שנשלח לעוד מאות אלפי אנשים. כאן נכנס לתמונה הסטארטאפ הישראלי Apptor AI שנחשף היום (ג').</p>
+<h2>&quot;אנחנו לא עוד שכבה&quot;</h2>
+<p>בשיחה עם גיקטיים אומר יואב שפרינגר, מייסד-שותף ומנכ&quot;ל Apptor AI, כי המטרה שלהם היא להחליף את כל ערימת התוכנות והשירותים הזו במערכת אחת שעושה את כל העבודה. &quot;אנחנו לא עוד שכבה מעל Klaviyo או Braze (מערכות אוטומציה שיווקית לשליחה של מיילים, הודעות טקסט וכו, שאתם אולי מכירים, אבל מקבלים מהן הודעות מהאתרים שבהם אתם קונים, י.א.). אנחנו מחליפים אותן ומטפלים גם בשליחה, כך שההחלטה והביצוע יושבים באותו מנוע ולא הולכים לאיבוד בין מערכות&quot;, הוא מסביר.</p>
+<p>מבחינה טכנולוגית, המנוע האג'נטי של החברה מתחבר לדאטה של המותג ומריץ יותר מ-50 מודלים במקביל עבור כל לקוח. המודלים מנתחים אלפי נקודות מידע בזמן אמת כדי לחזות מה הצעד הבא של המשתמש, בוחרים את הערוץ המתאים לפנות אליו והעיתוי, מנסחים עבורו מסר מותאם אישית, שולחים אותו ולומדים מהתוצאה &#8211; האם ההודעה נפתחה, האם הלקוח לחץ על הלינק וכו. הצוות האנושי רק צריך להגדיר את האסטרטגיה והגבולות, והמערכת רצה לבד.</p>
+<div id="attachment_597440" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-597440" class="wp-image-597440 size-large" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/final-press-release-pic-1024x575.jpg" alt="" width="1024" height="575" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/final-press-release-pic-1024x575.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/final-press-release-pic-300x168.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/final-press-release-pic-768x431.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/final-press-release-pic-1536x862.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/final-press-release-pic-793x445.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/final-press-release-pic.jpg 1600w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597440" class="wp-caption-text">יואב שפרינגר וגלעד עזרא, מייסדי Apptor. תמונה: Apptor</p></div>
+<p>לדברי שפרינגר, הגישה הזו כבר מייצרת מספרים מרשימים בשטח: מול קבוצות ביקורת, מותגים שעובדים עם המערכת מציגים עלייה ממוצעת של 16% בשימור לקוחות, צמיחה של 12% במדד ה-Lifetime value (או LTV), וזינוק של 9.5% בהכנסות, לצד חיתוך של יותר מ-50% בהוצאות השיווק.</p>
+<p>דוגמה לכך היא חברת MAKE Wellness, שהחליפה מערך ידני מבוסס Attentive (מערכת שיווק ושליחת הודעות שיווקיות) במנוע של הסטארטאפ הישראלי, ורשמה עלייה של 11% במכירות תוך קיצוץ של 61% בהוצאות השיווק.</p>
+<p>Apptor AI הוקמה בדצמבר 2024 על ידי שפרינגר (מנכ&quot;ל) וגלעד עזרא (CTO), שניהם בוגרי יחידה 8200 וזוכי פרס ביטחון ישראל על פיתוח מערכות חיזוי ולמידה. כספי הגיוס ישמשו להאצת הפיתוח ולהקמת מערך המכירות של החברה בארה&quot;ב. היום מודיע הסטארטאפ על השלמת סבב גיוס סיד בהיקף של 7 מיליון דולר. את הסבב הובילה קרן PICO Venture Partners הישראלית, והשתתפו בו קרן Mosaic Ventures הלונדונית ושורה של אנג'לים מוכרים כמו המשקיע זהר גילון; רן שריג ואפי כהן, מייסדי <a href="https://www.geektime.co.il/tag/datorama/">Datorama</a>; ניר גרינברג, מייסד <a href="https://www.geektime.co.il/tag/natural-intelligence/">Natural Intelligence</a>; ומייסד AeroScout יובל בר-גיל.</p>
+<p>על פי הנתונים של החברה, אפטור חצתה רף של 4 מיליון דולר ARR עם יותר מ-20 לקוחות אנטרפרייז, אפס נטישה ושיעור שימור הכנסות נטו (NRR) של 250% &#8211; וכל זה עוד לפני שהעסיקה איש מכירות אחד.</p>
+<p>&nbsp;</p>
+<p>The post <a href="https://www.geektime.co.il/apptor-ai-raises-7m-seed/">4 מיליון דולר מכירות בלי איש מכירות אחד: Apptor AI נחשף ומגייס 7 מיליון דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.geektime.co.il/apptor-ai-raises-7m-seed/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>סטארטאפ ישראלי שעוד לא נחשף נמכר עכשיו ב-100 מיליון דולר</title>
+		<link>https://www.geektime.co.il/chainalysis-acquires-israeli-startup-gen-labs/</link>
+					<comments>https://www.geektime.co.il/chainalysis-acquires-israeli-startup-gen-labs/#respond</comments>
+		
+		<dc:creator><![CDATA[יניב אביטל]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 14:00:41 +0000</pubDate>
+				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
+		<category><![CDATA[כללי]]></category>
+		<category><![CDATA[סטארטאפ והון סיכון]]></category>
+		<category><![CDATA[Gen Labs]]></category>
+		<category><![CDATA[Chainalysis]]></category>
+		<category><![CDATA[סטארטאפ]]></category>
+		<category><![CDATA[אקזיט]]></category>
+		<guid isPermaLink="false">https://www.geektime.co.il/?p=597407</guid>
+
+					<description><![CDATA[<p>חברת Chainalysis, שמפתחת פלטפורמה למעקב אחרי תנועות כספים בבלוקצ'יין ומניעת הונאות, הודיעה היום (ב') על רכישת Gen Labs, סטארטאפ ישראלי שפעל עד עכשיו מתחת לרדאר, ופיתח תשתיות בלוקצ'יין לתשלומים של סוכני AI. סכום העסקה לא פורסם רשמית, אבל לפי הערכות בשוק מדובר בעסקת מניות שעשויה להגיע לשווי של כ-100 מיליון דולר. &#34;סוכני AI מתחילים להעביר [&#8230;]</p>
+<p>The post <a href="https://www.geektime.co.il/chainalysis-acquires-israeli-startup-gen-labs/">סטארטאפ ישראלי שעוד לא נחשף נמכר עכשיו ב-100 מיליון דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div id="attachment_597416" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-597416" class="size-large wp-image-597416" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Gen-Labs-Anat-Kazula-1024x683.jpeg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Gen-Labs-Anat-Kazula-1024x683.jpeg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Gen-Labs-Anat-Kazula-300x200.jpeg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Gen-Labs-Anat-Kazula-768x512.jpeg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Gen-Labs-Anat-Kazula-1536x1025.jpeg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Gen-Labs-Anat-Kazula-398x265.jpeg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Gen-Labs-Anat-Kazula-793x529.jpeg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Gen-Labs-Anat-Kazula.jpeg 1619w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597416" class="wp-caption-text">תמונה: ענת קזולה</p></div>
+<p>חברת <a href="https://www.geektime.co.il/tag/chainalysis/">Chainalysis</a>, שמפתחת פלטפורמה למעקב אחרי תנועות כספים בבלוקצ'יין ומניעת הונאות, הודיעה היום (ב') על רכישת Gen Labs, סטארטאפ ישראלי שפעל עד עכשיו מתחת לרדאר, ופיתח תשתיות בלוקצ'יין לתשלומים של סוכני AI. סכום העסקה לא פורסם רשמית, אבל לפי הערכות בשוק מדובר בעסקת מניות שעשויה להגיע לשווי של כ-100 מיליון דולר.</p>
+<p>&quot;סוכני AI מתחילים להעביר כסף בעצמם. הם ייצרו הזדמנויות עסקיות חדשות, אך גם דרכים חדשות בהן פושעים יכולים לנצלם&quot;, אמר ג'ונתן לוין, מנכ&quot;ל Chainalysis. &quot;המטרה שלנו היא לעזור ללקוחות לסמוך על התשתיות שבאמצעותן הם מעבירים כספים ולשבש את מימון הפשיעה, בין שמאחורי ההעברה עומד אדם ובין שעומדת מאחוריה מכונה&quot;.</p>
+<p>כחלק מהמהלך, יותר מ-30 אנשי הנדסה ומוצר של Gen Labs יצטרפו למרכז הפיתוח של Chainalysis בתל אביב, ובסטארטאפ כבר מציינים כי יש תוכניות לגייס עובדים נוספים בישראל. בנוסף, שלושה ממייסדי החברה הנרכשת יצטרפו להנהלה העולמית של הרוכשת: איתי מלינגר ימונה לסמנכ&quot;ל האסטרטגיה, דן ידלין לסמנכ&quot;ל הטכנולוגיות ושמר שוורץ לסמנכ&quot;ל המוצר.</p>
+<h2>היזמים שמכרו חברות לפייפאל ו-IBM</h2>
+<p>השלושה אגב לא זרים לקונספט של אקזיטים. מלינגר וידלין הקימו בעבר את <a href="https://www.geektime.co.il/paypal-acquires-curv/">חברת אבטחת הנכסים הדיגיטליים Curv, שנמכרה ל-PayPal ב-2021</a>, שם הוביל מלינגר את השקת המטבע היציב PYUSD. שוורץ, מצידו, היה ממייסדי<a href="https://www.geektime.co.il/wmware-acquires-octarine/"> Octarine שנרכשה על ידי VMware</a>, וכן ממייסדי XIV שנמכרה ל-IBM. מאז הקמתה גייסה Gen Labs סכום של 34 מיליון דולר בהובלת קרן a16z crypto, זרוע הבלוקצ'יין והקריפטו של אנדריסן-הורביץ, ובהשתתפות Haun Ventures.</p>
+<p>עבור Chainalysis זוהי הרכישה השלישית בישראל בשנתיים האחרונות, <a href="https://www.geektime.co.il/this-startup-just-got-acquired-in-stealth-mode/">לאחר שרכשה בעבר את Alterya</a> ו-<a href="https://www.geektime.co.il/flash/chainalysis-acquires-hexagate/">Hexagate</a>. צ'יינאליסיס הוקמה ב-2014, יושבת בניו יורק ומשרתת כיום יותר מ-1,600 לקוחות ב-110 מדינות, ושוויה בגיוס האחרון ב-2022 היה מעל ל-8 מיליארד דולר, למרות שעסקאות סקנדרי שנערכו לאחרונה מצביעות על שווי נמוך משמעותית.</p>
+<p>The post <a href="https://www.geektime.co.il/chainalysis-acquires-israeli-startup-gen-labs/">סטארטאפ ישראלי שעוד לא נחשף נמכר עכשיו ב-100 מיליון דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.geektime.co.il/chainalysis-acquires-israeli-startup-gen-labs/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>האם הסטארטאפ הישראלי הזה ירוויח ממשבר ההצפנה שמפחיד את העולם?</title>
+		<link>https://www.geektime.co.il/qiz-security-raises-19m-series-a/</link>
+					<comments>https://www.geektime.co.il/qiz-security-raises-19m-series-a/#comments</comments>
+		
+		<dc:creator><![CDATA[עידן בן טובים]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 13:05:34 +0000</pubDate>
+				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
+		<category><![CDATA[סטארטאפ והון סיכון]]></category>
+		<category><![CDATA[קיז סקיוריטי]]></category>
+		<category><![CDATA[QIZ Security]]></category>
+		<category><![CDATA[גיוס]]></category>
+		<category><![CDATA[הצפנה]]></category>
+		<guid isPermaLink="false">https://www.geektime.co.il/?p=597378</guid>
+
+					<description><![CDATA[<p>האזהרות של ה-NSA, OpenAI ומערך הסייבר הלאומי השבוע הבהירו דבר אחד: שיטות ההצפנה שמגינות על האינטרנט נמצאות על זמן שאול. אבל בזמן שארגונים נכנסים לפאניקה ומנסים להבין מאיפה בכלל מתחילים לעדכן מערכות, סטארטאפ ישראלי שהוקם על ידי יזמים סדרתיים חושף גיוס של 19 מיליון דולר &#8211; ומסביר כיצד ניתן להיערך לתקופה המאתגרת הזו כבר עכשיו. [&#8230;]</p>
+<p>The post <a href="https://www.geektime.co.il/qiz-security-raises-19m-series-a/">האם הסטארטאפ הישראלי הזה ירוויח ממשבר ההצפנה שמפחיד את העולם?</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div id="attachment_597401" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-597401" class="size-large wp-image-597401" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/dreamstime_l_238478766-1024x671.jpg" alt="" width="1024" height="671" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/dreamstime_l_238478766-1024x671.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/dreamstime_l_238478766-300x197.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/dreamstime_l_238478766-768x503.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/dreamstime_l_238478766-1536x1007.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/dreamstime_l_238478766-2048x1342.jpg 2048w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/dreamstime_l_238478766-793x520.jpg 793w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597401" class="wp-caption-text">תמונה: Dreamstime</p></div>
+<p><a href="https://www.geektime.co.il/big-tech-nsa-urge-post-quantum-cryptography-migration/">האזהרות של ה-NSA, OpenAI ומערך הסייבר הלאומי השבוע</a> <a href="https://www.geektime.co.il/anthropic-openai-joined-statement/">הבהירו דבר אחד</a>: שיטות ההצפנה שמגינות על האינטרנט נמצאות על זמן שאול. אבל בזמן שארגונים נכנסים לפאניקה ומנסים להבין מאיפה בכלל מתחילים לעדכן מערכות, סטארטאפ ישראלי שהוקם על ידי יזמים סדרתיים חושף גיוס של 19 מיליון דולר &#8211; ומסביר כיצד ניתן להיערך לתקופה המאתגרת הזו כבר עכשיו.</p>
+<h2>לנהל את ההצפנה שלכם מקצה לקצה</h2>
+<p>הסטארטאפ <a href="https://gkt.me/qizsecurity">QIZ Security</a> מפתח פלטפורמה לניהול מצב ההצפנה בארגונים, או Cryptographic Posture Management אם תרצו, שמאפשרת לארגונים לעבור מההצפנה שהם משתמשים בה היום, להצפנה שתהיה בטוחה גם מחר. נשמע לכם כמו משהו שארגונים צריכים אחרי השבוע הזה? בן וולקוב, מנכ&quot;ל ומייסד שותף ב-QIZ, מסביר בשיחה עם גיקטיים שאחרי ההתקנה, הפלטפורמה מתחברת לשורה ארוכה של מקורות מידע שכבר קיימים אצל הלקוח, וגם ישירות למערכות עצמן, &quot;המערכת לא אוספת רק את המידע הקריפטוגרפי, אלא גם את כל ההקשר שמסביב לו: כל מה שצריך כדי לנהל את ההצפנה לאורך כל הדרך, מהגילוי ועד התיקון&quot;. לאחר מכן, מגיע מה שוולקוב טוען שהוא ייחודי לחברה, כאשר היא מקשרת בין כל פיסות המידע ליצירת תמונה אחת שלמה של כל מה שקורה בהצפנת הארגון.</p>
+<p><strong>אז מה הפער בין החלום של לעדכן את ההצפנות בלחיצת כפתור לבין המציאות?</strong></p>
+<p><strong>וולקוב:</strong> &quot;שום דבר לא קורה בלחיצת כפתור אחת. הלוואי שזה היה המצב, אבל זה פשוט לא מציאותי. מעבר לזה, אפשר לפתור בעיות הצפנה בהרבה מאוד דרכים. לפעמים מספיק שינוי פשוט בהגדרות, ולפעמים צריך להחליף חומרה או תוכנה, או לשנות קוד שלארגון בכלל אין גישה אליו. מספר האפשרויות כמעט אינסופי, ואין פתרון אחד שעושה את כל זה. וכאן נכנס היתרון שלנו: יש לנו תמונה מלאה, ולכן אנחנו יכולים לעזור ללקוח קודם כל לתעדף, אבל גם לתקן. אם מדובר, למשל, בשינוי הגדרות, אנחנו יכולים לבצע אותו בעצמנו, תוך בדיקה של ההשפעה על מערכות אחרות. אם צריך להחליף חומרה, אנחנו עוזרים לנתח את הסיכון ומעבירים לספק החומרה את המידע שהוא צריך. באותו אופן אנחנו יכולים לעזור בכל סוג אחר של בעיית הצפנה&quot;.</p>
+<div id="attachment_597387" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-597387" class="size-large wp-image-597387" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-11.52.06-1024x621.png" alt="" width="1024" height="621" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-11.52.06-1024x621.png 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-11.52.06-300x182.png 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-11.52.06-225x135.png 225w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-11.52.06-768x466.png 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-11.52.06-793x481.png 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-11.52.06.png 1108w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597387" class="wp-caption-text">תמונה: QIZ Security</p></div>
+<p>אז מה כן QIZ יכולה לעשות? לדברי וולקוב, לקוחות של החברה יכולים להבין איפה בארגון הם משתמשים בהצפנה שנפרצה, ולדעת אם היא יושבת באזור קריטי או פחות. &quot;מי שלא יודע את זה ומנסה לתקן בכל מקום, יבזבז הרבה זמן ומאמץ מיותרים&quot;, הוא מסביר. ברגע שהמערכת של החברה מוצאת את שורש הבעיה של כל ממצא, אפשר לבנות תעדוף הרבה יותר חכם ויעיל, אולם התיקון עצמו כבר תלוי מקרה: &quot;בהצפנה, תיקון הוא לא משהו שכל ארגון מפתח לבד: גופי התקינה קובעים אילו אלגוריתמים בטוחים, ואז צריך ליישם אותם. אם כבר יש תיקון כזה, אנחנו עוזרים ביישום. ושוב, אם מדובר בשינוי הגדרות, אנחנו יכולים לבצע אותו בעצמנו. ואם התיקון תלוי בדברים שאין לנו שליטה עליהם, אנחנו מציפים אותם ללקוח כדי שיוכל לפעול. למשל, לפנות לספקים שלו ולוודא שהם מטמיעים את התיקונים במוצרים שהם מספקים לו&quot;.</p>
+<h2>גיוס במקרה בזמן הטוב ביותר?</h2>
+<div id="attachment_597386" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-597386" class="size-large wp-image-597386" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/QIZ-1024x682.jpeg" alt="" width="1024" height="682" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/QIZ-1024x682.jpeg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/QIZ-300x200.jpeg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/QIZ-768x512.jpeg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/QIZ-1536x1024.jpeg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/QIZ-398x265.jpeg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/QIZ-793x529.jpeg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/QIZ.jpeg 2000w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597386" class="wp-caption-text">מייסדי QIZ &#8211; לני רידל, איטן ברמס, בן וולקוב. צילום באדיבות החברה</p></div>
+<p>וולקוב מכיר את כאב הראש הזה מקרוב, והוא מספר שעבד כיועץ לאחת מחברות ה-Big Four, ושם הוא נאלץ לבצע פרויקטים שכאלה באופן ידני: &quot;המיפוי ומציאת שורשי הבעיות תמיד לקחו המון זמן, משאבים וכסף, ובסוף יצאה תמונת מצב רגעית אחת. בפלטפורמה שלנו זה קורה באופן רציף ואוטומטי, וזה חוסך הרבה מאוד עבודה ידנית. ובנוסף, אנחנו נותנים מידע מפורט ברמה שלא יכולתי להשיג כשהייתי יועץ&quot;.</p>
+<p>היום (ב') מכריזה QIZ על השלמת סבב גיוס A בהיקף של 19 מיליון דולר, בהובלת Team8 ובהשתתפות המשקיעים הקיימים בחברה, Bessemer Venture Partners, Merlin Ventures, Evolution Equity Partners, Qbeat Ventures ו-Singtel Innov8.</p>
+<p>החברה הוקמה על ידי בן וולקוב (CEO), ממייסדי <a href="https://www.geektime.co.il/traffix-systems-f5-exit/">Traffix Systems, שנרכשה על ידי F5</a>, ו-Sedona Systems, שנרכשה על ידי סיסקו, וממקימי <a href="https://www.geektime.co.il/otonomo-merges-with-spac-to-enter-nasdaq-at-1-4b-valuation/">Otonomo</a> שהונפקה בבורסה; ד&quot;ר איטן ברמס (סמנכ&quot;ל אסטרטגיה) אשר הוביל בדלויט את פעילות הייעוץ העולמית בהיערכות לאיומי מחשוב קוונטי, ושימש עמית בפרויקט אבטחת הקוונטום של הפורום הכלכלי העולמי; ולני רידל (CTO), שהספיק לכהן כ-CTO ב-5 סטארטאפים שהגיעו לאקזיט, בהם גם Traffix.</p>
+<p><strong>אי אפשר להתעלם מהתזמון של ההכרזה על הגיוס, בדיוק בשבוע שבו כולם נכנסים לפאניקה ומבינים שהם חייבים לעדכן את ההצפנות שלהם. זה מקרי?</strong></p>
+<p><strong>וולקוב:</strong> &quot;הביקוש בשוק עלה מאוד בשנה האחרונה. הצו הנשיאותי של ממשל טראמפ ביוני נתן דחיפה גדולה לכל התחום, והוא גם הוביל להתעניינות משמעותית של משקיעים בחברה שלנו. אז גם אם לציבור הרחב זה לא היה גלוי, מה שקרה בשבוע-שבועיים האחרונים הוא בעיקר האצה של תהליך שהתחיל הרבה קודם. אני לא אגיד שאין קשר בין האירועים, אבל זה לא שעד עכשיו אף אחד לא התעניין ופתאום כולם כן&quot;.</p>
+<p><strong>ולקראת מה אנחנו הולכים? פאניקה מיותרת? כאוס?</strong></p>
+<p><strong>וולקוב:</strong> &quot;פאניקה זה לא טוב. לא זכור לי אף מקרה שבו החלטה טובה התקבלה מתוך פאניקה. אנשים תמיד רוצים ודאות, וכל עוד אין להם אותה, הם לא פועלים. זה בדיוק מה שקרה בתחום הזה בשנים האחרונות. האיום נראה כמו משהו של העתיד, ולכן לא לקחו אותו ברצינות. עכשיו, כשהוא פתאום נראה רציני, רבים נכנסים לפאניקה. מה יקרה מכאן? אני מעריך שנשמע עוד הכרזות כמו אלה של השבועות האחרונים. חלקן יתבררו כנכונות, וחלקן לא. אבל המגמה ברורה: ההתפתחויות בבינה מלאכותית מראות שוב ושוב שהמתמטיקה שעליה נשענת ההצפנה נמצאת תחת מתקפה רצינית, וסביר מאוד שזה רק ימשיך. לכן כולנו צריכים להתרגל לכך שהדברים ישתנו מהר. זה לא משנה אם האיום יגיע ממחשבים קוונטיים, מבינה מלאכותית או ממשהו חדש שאנחנו עוד לא יכולים לדמיין. הדבר הכי חשוב הוא להיות מוכנים לשינוי מהיר. וזה גם האתגר הכי גדול שעמדנו מולו בשנים האחרונות: ההצפנה הייתה נוקשה מאוד, והיא לא השתנתה לעתים קרובות או בקלות. את זה כולנו צריכים לשנות, כי מעכשיו השינוי יגיע מהר&quot;.</p>
+<p>The post <a href="https://www.geektime.co.il/qiz-security-raises-19m-series-a/">האם הסטארטאפ הישראלי הזה ירוויח ממשבר ההצפנה שמפחיד את העולם?</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.geektime.co.il/qiz-security-raises-19m-series-a/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>גיוס ענק 4 חודשים מההקמה: Kora גורמת לקרנות ולבכירי הסייבר לפתוח את הארנק</title>
+		<link>https://www.geektime.co.il/kora-security-raises-20m-seed-ai-cybersecurity-agents/</link>
+					<comments>https://www.geektime.co.il/kora-security-raises-20m-seed-ai-cybersecurity-agents/#comments</comments>
+		
+		<dc:creator><![CDATA[יניב אביטל]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
+		<category><![CDATA[סטארטאפ והון סיכון]]></category>
+		<category><![CDATA[קורה סקיוריטי]]></category>
+		<category><![CDATA[Kora Security]]></category>
+		<category><![CDATA[Striker]]></category>
+		<category><![CDATA[אודי מוקדי]]></category>
+		<category><![CDATA[יותם שגב]]></category>
+		<category><![CDATA[ניקש ארורה]]></category>
+		<category><![CDATA[סוכני AI]]></category>
+		<category><![CDATA[סטארטאפ]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[team8]]></category>
+		<category><![CDATA[סייבר]]></category>
+		<category><![CDATA[אסף רפפורט]]></category>
+		<category><![CDATA[גיוס הון]]></category>
+		<guid isPermaLink="false">https://www.geektime.co.il/?p=597351</guid>
+
+					<description><![CDATA[<p>להרים היום דמו לא רע בכלל של אייג'נט AI לסקיוריטי לוקח כמה שעות וקצת קפה. הבעיה מתחילה כשצריך להכניס אותו לפרודקשן בארגון גדול, לחבר אותו למערכות הקיימות ולוודא שהוא לא קורס בעדכון הראשון. על הפער הזה רוצה לענות הסטארטאפ הישראלי Kora Security, שנחשף היום (ב') עם גיוס Seed של 20 מיליון דולר, ארבעה חודשים בלבד [&#8230;]</p>
+<p>The post <a href="https://www.geektime.co.il/kora-security-raises-20m-seed-ai-cybersecurity-agents/">גיוס ענק 4 חודשים מההקמה: Kora גורמת לקרנות ולבכירי הסייבר לפתוח את הארנק</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div id="attachment_597352" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-597352" class="size-large wp-image-597352" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/KORA-1024x678.jpeg" alt="" width="1024" height="678" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/KORA-1024x678.jpeg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/KORA-300x199.jpeg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/KORA-768x509.jpeg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/KORA-1536x1018.jpeg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/KORA-398x265.jpeg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/KORA-793x525.jpeg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/KORA.jpeg 1600w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597352" class="wp-caption-text">צוות Kora. תמונה: נתנאל טוביאס</p></div>
+<p style="direction: rtl;">להרים היום דמו לא רע בכלל של אייג'נט AI לסקיוריטי לוקח כמה שעות וקצת קפה. הבעיה מתחילה כשצריך להכניס אותו לפרודקשן בארגון גדול, לחבר אותו למערכות הקיימות ולוודא שהוא לא קורס בעדכון הראשון. על הפער הזה רוצה לענות הסטארטאפ הישראלי <a href="https://gkt.me/kora-security">Kora Security</a>, שנחשף היום (ב') עם גיוס Seed של 20 מיליון דולר, ארבעה חודשים בלבד אחרי שהוקם.</p>
+<h2>חסכון של מאות שעות עבודה בשבוע</h2>
+<p>בשיחה עם גיקטיים מסביר גל סלע, שותף-מייסד ומנכ&quot;ל Kora Security, שצוותי אבטחה בארגוני אנטרפרייז תקועים היום בין שתי אפשרויות לא מספיק טובות: פיתוח פנימי שמצריך תחזוקה ושיפור שוטף שאין להם כוח אדם ותשתית עבורם, או רכישה של מוצר מדף גנרי שלא מותאם בדיוק לכלים, התהליכים והמדיניות של הארגון. &quot;קל לבנות אב-טיפוס של סוכן AI, אבל קשה מאוד להביא אותו לרמה שעובדת בסביבה ארגונית אמיתית באופן שאפשר לסמוך עליו בתהליכים קריטיים&quot;, הוא אומר, ומוסיף שהתוצאה היא תהליכים שנשארים ידניים בזמן שהתוקפים צוברים יתרון.</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-597353" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/KORA.jpg" alt="" width="772" height="428" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/KORA.jpg 772w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/KORA-300x166.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/KORA-768x426.jpg 768w" sizes="auto, (max-width: 772px) 100vw, 772px" /></p>
+<p>במקום למכור עוד רישיון תוכנה ולשלוח את ה-CISO להסתדר לבד, Kora בונה, מפעילה ומתחזקת סוכני AI מותאמים בשתי שכבות. הראשונה היא Kora Orchestrator &#8211; שכבת תשתית שכוללת Evals או בדיקות ייעודיות לסייבר, פידבק לופ ללמידה אוטונומית ויכולות Post-training ו-RL על מודלים פתוחים, שחלק מרכיביה נמכרים גם כמוצר נפרד למעבדות AI גדולות. מעליה פועלים מהנדסי FDE של החברה, שממפים את ה-use case אצל הלקוח, מתאימים את הפתרון למערכות ולהרשאות הקיימות ופורסים אותו תוך כשבוע &#8211; כשהמידע נשאר בתוך הארגון.</p>
+<p><strong>אבל אתם לא באמת מפתחים מודל משלכם, במה המוצר שונה מכל אינטגרציה אחרת שארגונים עושים עם LLMים מתמחים בסייבר?</strong></p>
+<p><strong>סלע:</strong> &quot;מודל טוב זה משמעותי, אבל החלק החשוב הוא כל מה שמסביב למודל. אינטגרציה רגילה ל-LLM נגמרת ביום שהיא עולה, ומשם הצוות צריך לתחזק אותה לבד, בעוד שה-Orchestrator ותשתית ה-Evals שלנו מודדים, מנטרים ומשפרים את הסוכן כל הזמן. בנוסף, אנחנו מגדירים מראש מה נחשב הצלחה, ו-Kora לוקחת על עצמה את סיכון הבנייה. מבחינה מסחרית יש מחיר סופי קבוע לכל סוכן, וזה לא פרויקט שעות. יש כאן גם יתרון של ידע מצטבר &#8211; הפלטפורמה בנויה בצורה שהטמעת פתרון עשירי אצל ארגון משמעותית פשוטה מהראשון, כשבצוות פנימי הידע הזה נשאר בתוך ארגון אחד. מעבר לזה, העבודה עם מעבדות frontier נותנת ל-Kora יכולת מדידה של ביצועי AI על משימות אבטחה שלרוב הארגונים אין&quot;.</p>
+<p>מהנתונים שחושף סלע עולה שהסוכנים של החברה כבר רצים בפרודקשן בארגוני ענק בתחומי הפיננסים, הבריאות, התעשייה, התחבורה והטכנולוגיה, במשימות כמו תיקון אוטומטי של חולשות בספריות צד שלישי עד רמת PR שעובר CI/CD, ו-patching של endpoints. אצל לקוח אחד, הוא מספר לנו, תוקנו יותר מ-500 חולשות תוך כמה שבועות וזמן התיקון ירד לפחות משש שעות. אצל אחר, סוכן טריאז' פישינג סגר 74% מההתראות בלי להסלים אותן לאנליסט וחסך מעל 300 שעות עבודה בשבוע. בארגון נוסף צנחה החולשה הוותיקה ביותר בתחנות הקצה מ-206 ימים ל-13, ובחברת frontier AI קוצר תהליך הערכת סיכוני ספקים משבועות ל-17 דקות.</p>
+<h2>20 מיליון דולר לבוגרי תלפיות</h2>
+<p>את Kora Security הקימו ב-2026 גל סלע (מנכ&quot;ל) ועומר עפרוני (CPO), בוגרי תלפיות שבעבר הובילו תחומים ב-Cyera וב-Linx, לצד דור אטיאס (CTO), יוצא 8200 שהוביל את מחקר ה-AI ב-Cyera. החברה מעסיקה כיום מעל 25 עובדים בתל אביב.</p>
+<p>כאמור, היום מודיעה קורה על סבב Seed בהיקף חריג של 20 מיליון דולר בהובלת הקרנות Team8 ו-Striker, ובהשתתפות כמה מהאנג'לים הפעילים בתחום הסייבר: ניקש ארורה, מנכ&quot;ל Palo Alto Networks; אסף רפפורט, מייסד ומנכ&quot;ל Wiz; אודי מוקדי, מייסד CyberArk; ויותם שגב, מייסד ומנכ&quot;ל Cyera. ההון שגויס ישמש להרחבת הצוות והפעילות המסחרית בארה&quot;ב.</p>
+<p>&quot;במשך שנים תעשיית הסייבר סיפקה למנהלי אבטחת המידע עוד ועוד כלים, אבל האחריות לחבר ביניהם, להפעיל אותם ולהפיק מהם ערך נותרה בידיהם&quot;, מסר לירן גרינברג, מייסד-שותף ושותף מנהל ב-Team8. &quot;ה-AI משנה את המשוואה, אבל לא מעצמו. לפי סקר שלנו, 65% מצוותי האבטחה כבר מפעילים סוכני AI או מנסים אותם בפיילוט, אבל למעלה מ-50% מהם כבר נתקלים בקושי לעקוב אחריהם ולנטר אותם&quot;.</p>
+<p>The post <a href="https://www.geektime.co.il/kora-security-raises-20m-seed-ai-cybersecurity-agents/">גיוס ענק 4 חודשים מההקמה: Kora גורמת לקרנות ולבכירי הסייבר לפתוח את הארנק</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.geektime.co.il/kora-security-raises-20m-seed-ai-cybersecurity-agents/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>דמי חנוכה: הסטארטאפ Covenant גייס 500 מיליון דולר ושווה 4 מיליארד דולר</title>
 		<link>https://www.geektime.co.il/covenant-raised-500m-series-c/</link>
 					<comments>https://www.geektime.co.il/covenant-raised-500m-series-c/#respond</comments>
@@ -47,7 +248,7 @@
 					<description><![CDATA[<p>סטארטאפ הדיפנס-טק הישראלי Covenant נחשף רק בחודש ספטמבר האחרון עם גיוסים של רבע מיליארד דולר. עכשיו, הוא מודיע על השלמת סבב גיוס עצום בהיקף של 500 מיליון דולר. מערכות נשק במחיר נמוך המוצר המרכזי של החברה הוא Anthem, מערכת נשק לטווח ארוך שמסוגלת לשאת חימוש כבד. הרעיון של Covenant הוא לייצר את המערכת באלפי יחידות [&#8230;]</p>
 <p>The post <a href="https://www.geektime.co.il/covenant-raised-500m-series-c/">דמי חנוכה: הסטארטאפ Covenant גייס 500 מיליון דולר ושווה 4 מיליארד דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<div id="attachment_591565" style="width: 1034px" class="wp-caption aligncenter"><img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-591565" class="size-large wp-image-591565" src="https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-1024x683.jpg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-1024x683.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-768x512.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-1536x1024.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-2048x1366.jpg 2048w, https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-793x529.jpg 793w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-591565" class="wp-caption-text">תמונה: Covenant</p></div>
+										<content:encoded><![CDATA[<div id="attachment_591565" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-591565" class="size-large wp-image-591565" src="https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-1024x683.jpg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-1024x683.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-768x512.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-1536x1024.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-2048x1366.jpg 2048w, https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/09/Anthem-_-In-Flight-793x529.jpg 793w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-591565" class="wp-caption-text">תמונה: Covenant</p></div>
 <p>סטארטאפ הדיפנס-טק הישראלי <a href="https://www.geektime.co.il/tag/covenant/">Covenant</a> <a href="https://www.geektime.co.il/covenant-exits-stealth-with-250m-funding/">נחשף רק בחודש ספטמבר האחרון עם גיוסים של רבע מיליארד דולר</a>. עכשיו, הוא מודיע על השלמת סבב גיוס עצום בהיקף של 500 מיליון דולר.</p>
 <h2>מערכות נשק במחיר נמוך</h2>
 <p>המוצר המרכזי של החברה הוא Anthem, מערכת נשק לטווח ארוך שמסוגלת לשאת חימוש כבד. הרעיון של Covenant הוא לייצר את המערכת באלפי יחידות ובעלות נמוכה בהרבה מהחלופות בשוק, כדי לפתור את השחיקה המהירה במלאי הטילים המדויקים של צבאות המערב. על פי דיווחים שונים, עלות כל טיל צפויה לעמוד על כמה מאות אלפי דולרים, נשמע יקר עד שמשווים לעלות של כל טיל טומהוק, שעומדת על כ-2 מיליון דולר לטיל אחד.</p>
@@ -83,10 +284,10 @@
 					<description><![CDATA[<p>ענקית הסייבר האמריקאית F5 הודיעה היום (ו') שתרכוש את הסטארטאפ הישראלי Zenity ב-700 מיליון דולר לפני התאמות שוטפות וסגירת חובות ומזומנים. בעברית מדוברת, זה אומר שבנוסף לתג המחיר הזה, F5 תוסיף מענקי מניות כדי להשאיר את היזמים וחלק מהעובדים של Zenity אצלה. בנוסף, על פי ההערכות, כ-100 מיליון דולר שנשארו בקופה של זניטי מהגיוס הקודם, [&#8230;]</p>
 <p>The post <a href="https://www.geektime.co.il/f5-acquires-zenity-ai-agent-security-900-million/">אקזיט: Zenity הישראלית נמכרת בכ-900 מיליון דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<div id="attachment_589125" style="width: 1034px" class="wp-caption aligncenter"><img decoding="async" aria-describedby="caption-attachment-589125" class="size-large wp-image-589125" src="https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew-1024x576.jpeg" alt="" width="1024" height="576" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew-1024x576.jpeg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew-300x169.jpeg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew-768x432.jpeg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew-1536x864.jpeg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew-793x446.jpeg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew.jpeg 1600w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-589125" class="wp-caption-text">הצוות של Zenity | צילום: יעל בקר</p></div>
+										<content:encoded><![CDATA[<div id="attachment_589125" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-589125" class="size-large wp-image-589125" src="https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew-1024x576.jpeg" alt="" width="1024" height="576" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew-1024x576.jpeg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew-300x169.jpeg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew-768x432.jpeg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew-1536x864.jpeg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew-793x446.jpeg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew.jpeg 1600w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-589125" class="wp-caption-text">הצוות של Zenity | צילום: יעל בקר</p></div>
 <p>ענקית הסייבר האמריקאית F5 הודיעה היום (ו') שתרכוש את הסטארטאפ הישראלי <a href="https://www.geektime.co.il/tag/zenity/">Zenity</a> ב-700 מיליון דולר לפני התאמות שוטפות וסגירת חובות ומזומנים.</p>
 <p>בעברית מדוברת, זה אומר שבנוסף לתג המחיר הזה, F5 תוסיף מענקי מניות כדי להשאיר את היזמים וחלק מהעובדים של Zenity אצלה. בנוסף, על פי ההערכות, כ-100 מיליון דולר שנשארו בקופה של זניטי מהגיוס הקודם, ישמשו כדי לתגמל את הפאונדרים והעובדים, כך שסך העסקה צפוי לעמוד על כ-900 מיליון דולר. אם וכאשר תושלם העסקה היא צפויה להיות הגדולה בתחום בישראל ובין הגדולות בעולם.</p>
-<div id="attachment_597206" style="width: 1034px" class="wp-caption aligncenter"><img decoding="async" aria-describedby="caption-attachment-597206" class="size-large wp-image-597206" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders-1024x683.jpeg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders-1024x683.jpeg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders-300x200.jpeg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders-768x512.jpeg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders-1536x1024.jpeg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders-398x265.jpeg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders-793x529.jpeg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders.jpeg 1600w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597206" class="wp-caption-text">מייסדי זניטי בן קליגר ומיכאל ברגורי. תמונה: Zenity</p></div>
+<div id="attachment_597206" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-597206" class="size-large wp-image-597206" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders-1024x683.jpeg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders-1024x683.jpeg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders-300x200.jpeg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders-768x512.jpeg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders-1536x1024.jpeg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders-398x265.jpeg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders-793x529.jpeg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Zenity-Founders.jpeg 1600w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597206" class="wp-caption-text">מייסדי זניטי בן קליגר ומיכאל ברגורי. תמונה: Zenity</p></div>
 <p>זניטי, שהוקמה ב-2021 על ידי בן קליגר ומיכאל ברגורי, מפתחת פלטפורמה לאבטחת סוכני ה-AI הפעילים בארגון. <a href="https://www.geektime.co.il/zenity-raises-16-5m-series-a/">החברה נחשפה לראשונה ב-2023</a>, כשהבשורה שהביאה התמקדה באבטחת פיתוחי Low/No-Code, אבל הזינוק בתחום ה-AI והכניסה המסיבית של סוכני AI לארגונים הובילו אותה לתחום הזה, והיא היתה <a href="https://www.geektime.co.il/chatgpt-zero-click-found/">בין הראשונות למצוא חולשות ב-ChatGPT</a>. המוצר של החברה כולל ניתוח התנהגות והבנת ההקשר והכוונה של כל אייג'נט, במקום להסתמך רק על כללים קשיחים או בדיקה של תעבורת דאטה בלבד.</p>
 <p>&quot;סוכני ה-AI הם נקודת המפגש בין מהפכת ה-AI לבין עולם העסקים, ולכן פיתחנו פלטפורמה המתמקדת בסוכנים ומאפשרת להגן עליהם בכל סביבה שבה הם פועלים&quot;, אמר בן קליגר, מייסד שותף ומנכ&quot;ל Zenity. קליגר הוסיף: &quot;כשמדובר בסוכני בינה מלאכותית, יש חשיבות מכרעת ליכולת להבין את הכוונה העומדת מאחורי פעולותיהם ולקבוע מתי נכון להתערב, שכן איננו רוצים לוותר על השיפור המשמעותי בפרודוקטיביות שהם יכולים להביא לארגונים&quot;. במסגרת העסקה המוצר של Zenity ימוזג לתוך פלטפורמת אבטחת ה-AI של F5, כך שהניטור יתבצע גם ברמת האייג'נט וההתנהגות שלו וגם ברמת התעבורה וממשקי ה-API.</p>
 <p>מרכז הפיתוח בישראל, שבו עובדים 160 מתוך 260 עובדי Zenity, יישאר ואף יגדל במסגרת התפקיד שהוא ייקח בפיתוח של פלטפורמת אבטחת ה-AI העולמית של F5. במקביל, קליגר יתמנה ל-Managing Director של פעילות הפלטפורמה, ומיכאל ברגורי יוביל את מרכז הפיתוח הישראלי וינהל את המחקר של Zenity Labs לצד F5 Labs.</p>
@@ -173,7 +374,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.geektime.co.il/ora-seed-and-a-series-with-75m/feed/</wfw:commentRss>
-			<slash:comments>10</slash:comments>
+			<slash:comments>11</slash:comments>
 		
 		
 			</item>
@@ -1020,227 +1221,6 @@
 					
 					<wfw:commentRss>https://www.geektime.co.il/spines-raises-29m/feed/</wfw:commentRss>
 			<slash:comments>4</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>בכירים באנת&#039;רופיק ומיקרוסופט משקיעים בסטארטאפ ישראלי שבודק אם מערכות האבטחה שלכם עובדות או &#034;עובדות&#034;</title>
-		<link>https://www.geektime.co.il/brava-security-seed-funding-ai-telemetry-fix/</link>
-					<comments>https://www.geektime.co.il/brava-security-seed-funding-ai-telemetry-fix/#comments</comments>
-		
-		<dc:creator><![CDATA[יניב אביטל]]></dc:creator>
-		<pubDate>Wed, 04 Nov 2026 14:00:09 +0000</pubDate>
-				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
-		<category><![CDATA[סטארטאפ והון סיכון]]></category>
-		<category><![CDATA[Brava]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[SIEM]]></category>
-		<category><![CDATA[אבטחת מידע]]></category>
-		<category><![CDATA[סייבר]]></category>
-		<category><![CDATA[גיוס הון]]></category>
-		<guid isPermaLink="false">https://www.geektime.co.il/?p=594864</guid>
-
-					<description><![CDATA[<p>&#34;היום כמעט אף ארגון לא יכול לענות בוודאות על השאלה הכי בסיסית באבטחת מידע: אם מישהו ינסה לתקוף אותנו מחר, האם נזהה את זה?&#34; אומר בשיחה עם גיקטיים עידן בצרי, מנכ&#34;ל הסטארטאפ החדש Brava. ארגונים שופכים סכומי עתק על מערכות SIEM ואלפי חוקי זיהוי, אבל בפועל מנהלי אבטחת מידע מגלים לא פעם שחוקים נשברים בשקט, [&#8230;]</p>
-<p>The post <a href="https://www.geektime.co.il/brava-security-seed-funding-ai-telemetry-fix/">בכירים באנת&#039;רופיק ומיקרוסופט משקיעים בסטארטאפ ישראלי שבודק אם מערכות האבטחה שלכם עובדות או &quot;עובדות&quot;</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<div id="attachment_594865" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-594865" class="size-large wp-image-594865" src="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Brava-1024x683.jpg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Brava-1024x683.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Brava-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Brava-768x512.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Brava-1536x1024.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Brava-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Brava-793x529.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Brava.jpg 1620w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-594865" class="wp-caption-text">תמונה: רועי שור</p></div>
-<p>&quot;היום כמעט אף ארגון לא יכול לענות בוודאות על השאלה הכי בסיסית באבטחת מידע: אם מישהו ינסה לתקוף אותנו מחר, האם נזהה את זה?&quot; אומר בשיחה עם גיקטיים עידן בצרי, מנכ&quot;ל הסטארטאפ החדש Brava. ארגונים שופכים סכומי עתק על מערכות SIEM ואלפי חוקי זיהוי, אבל בפועל מנהלי אבטחת מידע מגלים לא פעם שחוקים נשברים בשקט, לוגים מפסיקים להגיע ואזורי ענן שלמים נשארים חשופים. אמנם בדשבורד המרכזי של מנהלי האבטחה הכל נראה ירוק ויפה, אבל הכלים הקיימים כמו מבדקי חדירה מסורתיים או מערכות לאיתור חולשות מוגבלים למדי, ולרוב לא בודקים ברציפות את כל שרשרת ההתראה בסביבת הפרודקשן.</p>
-<h2>מחפשים תקיפות אפשריות</h2>
-<p>כאן נכנסת לתמונה הפלטפורמה של <a href="https://gkt.me/brava-security">Brava</a> הישראלית, שהופכת למעשה את סדר הפעולות. במקום להתחיל מהלוגים ולחפש בהם תקיפות מוכרות, המערכת מתחילה מהתקיפה עצמה. באמצעות אייג'נטים שאומנו על מידע מתקיפות אמיתיות, המערכת מייצרת את הטלמטריה המדויקת שתקיפה הייתה משאירה בסביבה הספציפית שלכם. לפני שאתם מתעלפים, כל זה קורה בלי להריץ שום נוזקה בפועל, כך שאין סכנה לשרתים או למידע שלכם.</p>
-<p>בצרי מסביר איך זה נראה בשטח: &quot;למשל, אם מתפרסמת טכניקה חדשה לגניבת הרשאות בענן, אנחנו יכולים לייצר את האירועים שהפעולות של התוקף היו משאירות במערכות, ולהעביר אותם דרך מערכות הזיהוי של הארגון. כך בודקים אם תתקבל התראה&quot;.</p>
-<p>אבל המערכת לא רק מצביעה על הבעיה אלא חוקרת אותה, וכשמתגלה פער, Brava עוקבת אחרי הנתונים. &quot;היא מזהה האם חוק הזיהוי חסר, האם הוא קיים אבל לא עובד, או שהאירועים הנדרשים בכלל לא מגיעים ל-SIEM ושדות קריטיים נחתכים בדרך&quot;, מוסיף בצרי. המערכת מסוגלת גם לתקן בעצמה את הפער, לכתוב חוקים חדשים, ולוודא שההתראה באמת מגיעה למי שצריך לראות אותה, &quot;כשיודעים מה לחפש בדאטה, כתיבת חוקי זיהוי היא החלק הקל. הקושי האמיתי הוא לדעת מראש איזו טלמטריה תייצר תקיפה בארגון מסוים&quot; הוא מסביר.</p>
-<h2>&quot;תוך עשר דקות גילינו ש-44 אחוזים מהחוקים היו שבורים&quot;</h2>
-<p>כדי להמחיש את עומק הבעיה שארגונים מתמודדים איתה, בצרי משתף כי מערכות של ספקית בריאות ענקית בקנדה הראו נתונים מטרידים: &quot;גילינו בתוך עשר דקות ש-44 אחוז מחוקי הזיהוי שלה היו שבורים ולא היו מסוגלים לייצר את ההתראות המצופות&quot;. אצל לקוח אחר, ברגע שנחשפו חולשות ב-PHP, החברה איפשרה להזריק את הנתונים המדומים ולבדוק מאות שרתים בפחות משעה. &quot;מצאנו שרתים שבהם הזיהוי לא היה מופעל, ובאזור שלם הלוגים בכלל לא זרמו. זה ההבדל בין לדעת שעשינו עדכון לבין לדעת שנראה תקיפה&quot;.</p>
-<p>בצרי גם מזהיר מההסתמכות העיוורת על הטרנד החם של התקופה: &quot;ארגונים ממהרים לתת לבינה מלאכותית לנהל את מרכזי הסייבר שלהם, אבל בינה שפועלת על ראיות שלא נבדקו עלולה להגיע למסקנות שגויות, ולפעול לפיהן במהירות של מכונה. אם המערכות החמיצו תקיפה, ה-AI לא יידע שעליו לחקור אותה&quot;.</p>
-<h2>יוצאי 8200 ותלפיות</h2>
-<p>את Brava הקימו עידן בצרי, המנכ&quot;ל, יוצא יחידת 8200 ובוגר תוכנית תלפיות ואיתי גבאי, ה-CTO, ששירת בצה&quot;ל בתפקידי פיתוח מערכות AI. היום (ד') נחשפת החברה לראשונה ומכריזה על גיוס סיד של 15 מיליון דולר. את סבב ההשקעה הובילו הקרנות F2 ו-Pitango עם השתתפות משקיעים פרטיים בהם בכירים במיקרוסופט, Anthropic וצ'ק פוינט.</p>
-<p>The post <a href="https://www.geektime.co.il/brava-security-seed-funding-ai-telemetry-fix/">בכירים באנת&#039;רופיק ומיקרוסופט משקיעים בסטארטאפ ישראלי שבודק אם מערכות האבטחה שלכם עובדות או &quot;עובדות&quot;</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.geektime.co.il/brava-security-seed-funding-ai-telemetry-fix/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>הסטארטאפ Sentra שהוקם על ידי מפקד 8200 לשעבר מגייס 150 מיליון דולר</title>
-		<link>https://www.geektime.co.il/sentra-nabs-major-funding-round/</link>
-					<comments>https://www.geektime.co.il/sentra-nabs-major-funding-round/#comments</comments>
-		
-		<dc:creator><![CDATA[אושרי אלקסלסי]]></dc:creator>
-		<pubDate>Wed, 04 Nov 2026 12:00:25 +0000</pubDate>
-				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
-		<category><![CDATA[סנטרה]]></category>
-		<category><![CDATA[Sentra]]></category>
-		<category><![CDATA[גיוס]]></category>
-		<category><![CDATA[גיוס הון]]></category>
-		<guid isPermaLink="false">https://www.geektime.co.il/?p=594940</guid>
-
-					<description><![CDATA[<p>כשארגונים דוהרים לענן ומאמצים כלי AI בקצב מהיר, משהו אחד נשאר מאחור &#8211; השליטה במידע הרגיש. פתאום אף אחד לא באמת יודע איפה יושב הדאטה או למי יש גישה אליו. הסטארטאפ הישראלי Sentra, שמורכב מבכירי 8200 לשעבר החליט לעשות לזה סוף, ועל הדרך גם להראות למיקרוסופט איך עושים את זה נכון. עכשיו הוא חושף גיוס [&#8230;]</p>
-<p>The post <a href="https://www.geektime.co.il/sentra-nabs-major-funding-round/">הסטארטאפ Sentra שהוקם על ידי מפקד 8200 לשעבר מגייס 150 מיליון דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<div id="attachment_544611" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-544611" class="size-large wp-image-544611" src="https://cdn.geektime.co.il/wp-content/uploads/2025/04/sentra-1024x683.jpeg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2025/04/sentra-1024x683.jpeg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2025/04/sentra-300x200.jpeg 300w, https://cdn.geektime.co.il/wp-content/uploads/2025/04/sentra-768x512.jpeg 768w, https://cdn.geektime.co.il/wp-content/uploads/2025/04/sentra-1536x1024.jpeg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2025/04/sentra-2048x1366.jpeg 2048w, https://cdn.geektime.co.il/wp-content/uploads/2025/04/sentra-398x265.jpeg 398w, https://cdn.geektime.co.il/wp-content/uploads/2025/04/sentra-793x529.jpeg 793w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-544611" class="wp-caption-text">צילום: Roman Boyzov</p></div>
-<p>כשארגונים דוהרים לענן ומאמצים כלי AI בקצב מהיר, משהו אחד נשאר מאחור &#8211; השליטה במידע הרגיש. פתאום אף אחד לא באמת יודע איפה יושב הדאטה או למי יש גישה אליו. הסטארטאפ הישראלי Sentra, שמורכב מבכירי 8200 לשעבר החליט לעשות לזה סוף, ועל הדרך גם להראות למיקרוסופט איך עושים את זה נכון. עכשיו הוא חושף גיוס ענק.</p>
-<h2>&quot;נקודת המוצא חייבת להיות שהחדירה או הפריצה תתרחש במוקדם או במאוחר&quot;</h2>
-<p>&quot;אף גורם בארגון אינו יודע בוודאות היכן נמצא כל המידע הרגיש, למי יש גישה אליו וכיצד הוא נע. זוהי נקודה כואבת ומשמעותית עבור צוותי אבטחה וקומפלייאנס בארגונים החשופים גם לאירועי סייבר וגם לקנסות רגולטוריים כבדים ברחבי העולם&quot;, מסביר בשיחה עם גיקטיים רון רייטר, מייסד-שותף ו-CTO של סנטרה.</p>
-<p>לדבריו, הכלים הוותיקים הקיימים בשוק כמו DLP מסורתי, CSPM ופתרונות ממוקדי תשתית, תוכננו פשוט לעידן אחר: &quot;הם בודקים את התשתית או את נקודות הקצה, ולא את הדאטה עצמו. הם אינם מבצעים גילוי וסיווג אוטומטיים בסקייל של ענן, ולכן מייצרים False Positives או מפספסים מידע שהארגונים לא מודעים אליו &#8211; בדיוק המקום שבו מתרחשות מתקפות סייבר בפועל&quot;.</p>
-<h2>לסרוק את הסלאק והגיטהאב</h2>
-<p>את בעיית השליטה במידע סנטרה רוצה למנוע עם פלטפורמת DSPM המותאמת לענן, שפועלת במודל Agentless וללא סוכנים מול סביבות הענן של הלקוח. המערכת יודעת לסרוק ולהגן על כל סביבה שבה קיים מידע רגיש, וזה כולל גם סביבות שמעבר לענן הקלאסי &#8211; כמו למשל M365, שירותי Google Workspace, שרתי קבצים בסביבות On-Premise, ואפליקציות ארגוניות כמו Slack, GitHub, Salesforce, JIRA ועוד.</p>
-<p>המוצר סורק ומגלה נתונים רגישים באופן אוטומטי, מסווג אותם באמצעות מודלים מתקדמים כמו למשל סיווג מבוסס מודלי שפה גדולים או LLMs, וממפה את גרף הגישה אליהם &#8211; מי מורשה לגשת, באילו הרשאות והיכן קיימות חריגות ממדיניות האבטחה. מעבר ל-DSPM הבסיסי, הפלטפורמה כוללת גם ממשקי Data Access Governance וזיהוי ותגובה לאירועי דאטה. המשמעות היא לא רק נראות ושקיפות, אלא גם אכיפה והתראה בזמן אמת על תנועות חריגות של המידע הארגוני.</p>
-<p>סנטרה הוקמה ב-2021 על ידי אסף כוחן, נשיא החברה ומפקד 8200 לשעבר; יואב רגב המשמש כמנכ&quot;ל החברה, וכיהן כמפקד מרכז הסייבר ב-8200; רון רייטר המכהן כ-CTO וניהל את מרכז הפיתוח של Oracle בתל אביב; ויאיר כהן כ-VP Product ששימש בתפקידי מוצר ב-Microsoft וב-Datadog.</p>
-<h2>ראש בראש מול מיקרוסופט</h2>
-<p>במהלך הריאיון רייטר חושף בפנינו כי אחד השירותים הבולטים שהם מצליחים לייתר הוא Microsoft Purview, שלדברי לקוחות החברה פשוט אינו מדויק מספיק. זאת מכיוון שהוא נשען בעיקר על זיהוי תבניות, מה שמייצר התראות שווא רבות ומפספס מידע רגיש &#8211; מציאות שגורמת לכך שמדיניות ה-DLP של הארגון מוחלת על בסיס נתונים שגויים.</p>
-<p>כדוגמה הוא מציין את אחת מחברות המזון והמשקאות הגדולות בעולם, שהיא בעלת אחת מהסביבות הגדולות ביותר של מיקרוסופט שאיתן עבדו בסנטרה &#8211; כזו שכללה כ-2.7 מיליארד קבצים ו-18 פטה-בייט של מידע. &quot;Purview היה מוטמע אצלם באופן עמוק, ולכן ביצענו השוואה ישירה על אותם הקבצים בדיוק, ובחנו אותם פרטנית יחד עם צוות האבטחה של הלקוח. ברמת הביטחון ש-Purview עצמו מגדיר כגבוהה, הוא סימן פי ארבעה יותר קבצים בהשוואה לסנטרה &#8211; כאשר רובם היו מסמכי מכס ופיננסים ללא כל מידע אישי. סנטרה מבינה את ההקשר של המידע ולא רק את הפורמט שלו&quot;. בעקבות הפער הזה, אותה חברת ענק עברה לפתרון של סנטרה.</p>
-<h2>נקודת המוצא: יפרצו אליכם בסוף</h2>
-<p><strong>ואיך אתם יכולים לפעול בסקייל, כשתוקפים יכולים &quot;לרסס&quot; ארגון במאות אייג'נטים שסורקים ומוצאים פגיעויות וחולשות שאף אחד לא מכיר? זה לא קרב אבוד?</strong></p>
-<p><strong>רייטר: </strong>&quot;נקודת המוצא חייבת להיות שהחדירה או הפריצה תתרחש במוקדם או במאוחר. לכן, האתגר המרכזי הוא מזעור הנזק: כיצד מונעים מראש זליגה של נתונים רגישים או סודות (Secrets) שעלולים לגרום לנזק קריטי לארגון במקרה של חדירה. המשחק עובר מתפיסה של 'מניעת כל חדירה' לתפיסה של 'צמצום דרסטי של משטח התקיפה הרלוונטי' &#8211; כי אם מרבית המידע הרגיש ממופה, מסווג ומוגבל בהרשאות גישה, גם תוקף שמצליח למצוא פרצה בתשתית לא בהכרח יגיע למידע הקריטי&quot;.</p>
-<h2>סבב גיוס חדש</h2>
-<p>היום (ד') חושפת החברה סבב השקעה מרשים בהיקף של 150 מיליון דולר. את הסבב הובילה קרן Capital One Ventures, והשתתפו בו גם המשקיעים הקיימים בחברה &#8211; Bessemer Venture Partners, Zeev Ventures, Standard Investments, Munich Re Ventures וקרן Key1 Capital. במסגרת ההשקעה, נציג מטעם Capital One יצטרף לדירקטוריון החברה.</p>
-<p>The post <a href="https://www.geektime.co.il/sentra-nabs-major-funding-round/">הסטארטאפ Sentra שהוקם על ידי מפקד 8200 לשעבר מגייס 150 מיליון דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.geektime.co.il/sentra-nabs-major-funding-round/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>סטארטאפ ישראלי שעוזר לחולים נמכר ברבע מיליארד דולר</title>
-		<link>https://www.geektime.co.il/tailormed-acquired-by-growthcurve-capital-250m/</link>
-					<comments>https://www.geektime.co.il/tailormed-acquired-by-growthcurve-capital-250m/#comments</comments>
-		
-		<dc:creator><![CDATA[יניב אביטל]]></dc:creator>
-		<pubDate>Tue, 03 Nov 2026 06:00:10 +0000</pubDate>
-				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
-		<category><![CDATA[סטארטאפ והון סיכון]]></category>
-		<category><![CDATA[טיילורמד]]></category>
-		<category><![CDATA[GrowthCurve]]></category>
-		<category><![CDATA[סטארטאפ]]></category>
-		<category><![CDATA[tailormed]]></category>
-		<category><![CDATA[אקזיט]]></category>
-		<category><![CDATA[רכישה]]></category>
-		<guid isPermaLink="false">https://www.geektime.co.il/?p=594828</guid>
-
-					<description><![CDATA[<p>מערכת הבריאות בארצות הברית ידועה לשמצה במורכבות שלה ובעלויות הטיפול הגבוהות. כתוצאה מזה, חולים רבים מוצאים את עצמם חסרי אונים מול מחירי תרופות מרשם &#8211; אגב גם כשיש להם ביטוח רפואי. הסטארטאפ הישראלי TailorMed פיתח פלטפורמה שמנסה לפתור בדיוק את הכאב הזה, על ידי איתור וחיבור אוטומטי של מטופלים לתוכניות סיוע ומימון שיעזרו להם לעמוד [&#8230;]</p>
-<p>The post <a href="https://www.geektime.co.il/tailormed-acquired-by-growthcurve-capital-250m/">סטארטאפ ישראלי שעוזר לחולים נמכר ברבע מיליארד דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<div id="attachment_594830" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-594830" class="wp-image-594830 size-large" src="https://cdn.geektime.co.il/wp-content/uploads/2026/11/national-cancer-institute-NFvdKIhxYlU-unsplash-1024x683.jpg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/11/national-cancer-institute-NFvdKIhxYlU-unsplash-1024x683.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/national-cancer-institute-NFvdKIhxYlU-unsplash-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/national-cancer-institute-NFvdKIhxYlU-unsplash-768x512.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/national-cancer-institute-NFvdKIhxYlU-unsplash-1536x1024.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/national-cancer-institute-NFvdKIhxYlU-unsplash-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/national-cancer-institute-NFvdKIhxYlU-unsplash-793x529.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/national-cancer-institute-NFvdKIhxYlU-unsplash.jpg 1920w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-594830" class="wp-caption-text">תמונה: Unsplash</p></div>
-<p>מערכת הבריאות בארצות הברית ידועה לשמצה במורכבות שלה ובעלויות הטיפול הגבוהות. כתוצאה מזה, חולים רבים מוצאים את עצמם חסרי אונים מול מחירי תרופות מרשם &#8211; אגב גם כשיש להם ביטוח רפואי. הסטארטאפ הישראלי TailorMed פיתח פלטפורמה שמנסה לפתור בדיוק את הכאב הזה, על ידי איתור וחיבור אוטומטי של מטופלים לתוכניות סיוע ומימון שיעזרו להם לעמוד בהוצאות הטיפול הכבדות.</p>
-<h2>כמעט 1,000 בתי חולים ברשת</h2>
-<p>המערכת של החברה מתחברת למעשה ישירות לגופים המטפלים, סורקת את הנתונים ומאתרת את מסלול המימון הרלוונטי ביותר לחולה. כיום הרשת שלה פרוסה ביותר מ-950 בתי חולים, אלפי מרפאות וכ-3,100 בתי מרקחת ברחבי ארצות הברית. לפי נתוני החברה, הפלטפורמה הגיעה עד כה ליותר מ-75 מיליון מטופלים וסייעה להשיג סיוע כספי בהיקף מצטבר של מעל ל-7.4 מיליארד דולר מאז 2020.</p>
-<div id="attachment_594829" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-594829" class="size-large wp-image-594829" src="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Cofounders-tailormed-square-1024x692.jpg" alt="" width="1024" height="692" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Cofounders-tailormed-square-1024x692.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Cofounders-tailormed-square-300x203.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Cofounders-tailormed-square-768x519.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Cofounders-tailormed-square-1536x1038.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Cofounders-tailormed-square-197x134.jpg 197w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Cofounders-tailormed-square-793x536.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Cofounders-tailormed-square.jpg 1840w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-594829" class="wp-caption-text">מייסדי TailorMed. תמונה: TailorMed</p></div>
-<p>עכשיו מודיעה קרן הפרייבט אקוויטי האמריקאית GrowthCurve כי תרכוש את השליטה בטיילורמד. למרות שהחברות לא חשפו רשמית את סכום הרכישה, ההערכות בשוק מדברות על עסקה על פי שווי שיכול להגיע ל-250 מיליון דולר. TailorMed הוקמה בשנת 2017 על-ידי שרוליק דבורסקי ואדם סיטון וגייסה עד היום כ-60 מיליון דולר, כשבמסגרת הרכישה מרבית בעלי המניות הקיימים צפויים למכור את האחזקות שלהם. על פי PitchBook, בין המשקיעים בחברה ניתן למצוא את בנק הפועלים, Samsung Next, קרן Windham, פיליפס, והקרנות Triventures, Sanara Capital, Bridges Israel, Almeda Ventures.</p>
-<p>&quot;כשהקמנו את החברה, יצאנו לפתור בעיה אישית עמוקה של מיליוני אמריקאים עם מצבים רפואיים קשים, שלא יכלו להרשות לעצמם את התרופות שנרשמו להם&quot;, מסביר שרוליק דבורסקי, מנכ&quot;ל ומייסד משותף בחברה. לדבריו, הם התחילו מטיפול בסוגיית המחיר, לא רק כדי להקל על הקושי הכלכלי של המטופלים אלא גם כדי לספק לצוותים רפואיים ולבתי מרקחת כלים קריטיים למתן טיפול יעיל. דבורסקי ציין כי הרוכשת שותפה למחויבות של טיילורמד למשימה, ומביאה תמיכה אסטרטגית משמעותית.</p>
-<p>ויגנש אייר, מנהל תחום הבריאות ב-GrowthCurve, הוסיף: &quot;אתגרי התמחור ובעיות נגישות הם נפוצים מדי. אנחנו מאמינים ש-TailorMed היא מובילת הקטגוריה בפתרון הבעיות הללו, ונרגשים לשתף פעולה כדי להמשיך להשקיע בפלטפורמה&quot;.</p>
-<p>The post <a href="https://www.geektime.co.il/tailormed-acquired-by-growthcurve-capital-250m/">סטארטאפ ישראלי שעוזר לחולים נמכר ברבע מיליארד דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.geektime.co.il/tailormed-acquired-by-growthcurve-capital-250m/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>אקזיטים במיליארדים, שפל בגיוסים</title>
-		<link>https://www.geektime.co.il/october-2026-monthly-funding-roundup/</link>
-					<comments>https://www.geektime.co.il/october-2026-monthly-funding-roundup/#respond</comments>
-		
-		<dc:creator><![CDATA[אושרי אלקסלסי]]></dc:creator>
-		<pubDate>Fri, 30 Oct 2026 10:05:21 +0000</pubDate>
-				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
-		<category><![CDATA[סיכום גיוסים אוקטובר 2026]]></category>
-		<category><![CDATA[סיכום גיוסים]]></category>
-		<category><![CDATA[אקזיט]]></category>
-		<category><![CDATA[גיוס הון]]></category>
-		<category><![CDATA[גיוסי הון]]></category>
-		<category><![CDATA[רכישה]]></category>
-		<guid isPermaLink="false">https://www.geektime.co.il/?p=594482</guid>
-
-					<description><![CDATA[<p>הבחירות אולי גנבו את כל תשומת הלב בשבועות האחרונים, אבל מה שקרה בחודש האחרון בהייטק הישראלי מעניין לא פחות, כשגיוסי ההון צללו לשפל שלא ראינו מאז תחילת המלחמה ובמקביל, האקזיטים רתחו עם עסקאות ענק ורכישות בזק. הנה כל מה שקרה באוקטובר 2026. מספר גיוסים נאה, הסכומים קצת פחות חודש אוקטובר, חודש &#34;אחרי החגים&#34; הקלאסי, לא [&#8230;]</p>
-<p>The post <a href="https://www.geektime.co.il/october-2026-monthly-funding-roundup/">אקזיטים במיליארדים, שפל בגיוסים</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<div id="attachment_545732" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-545732" class="size-large wp-image-545732" src="https://cdn.geektime.co.il/wp-content/uploads/2025/05/classiq-1024x682.jpeg" alt="" width="1024" height="682" srcset="https://cdn.geektime.co.il/wp-content/uploads/2025/05/classiq-1024x682.jpeg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2025/05/classiq-300x200.jpeg 300w, https://cdn.geektime.co.il/wp-content/uploads/2025/05/classiq-768x512.jpeg 768w, https://cdn.geektime.co.il/wp-content/uploads/2025/05/classiq-1536x1023.jpeg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2025/05/classiq-398x265.jpeg 398w, https://cdn.geektime.co.il/wp-content/uploads/2025/05/classiq-793x528.jpeg 793w, https://cdn.geektime.co.il/wp-content/uploads/2025/05/classiq.jpeg 1600w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-545732" class="wp-caption-text">צילום: אייל טואג</p></div>
-<p>הבחירות אולי גנבו את כל תשומת הלב בשבועות האחרונים, אבל מה שקרה בחודש האחרון בהייטק הישראלי מעניין לא פחות, כשגיוסי ההון צללו לשפל שלא ראינו מאז תחילת המלחמה ובמקביל, האקזיטים רתחו עם עסקאות ענק ורכישות בזק. הנה כל מה שקרה באוקטובר 2026.</p>
-<h2>מספר גיוסים נאה, הסכומים קצת פחות</h2>
-<p>חודש אוקטובר, חודש &quot;אחרי החגים&quot; הקלאסי, לא כלל לצערנו חזרה לשגרה עם מבול של גיוסי הון שנדחו &#8211; ואולי להיפך. החודש דווחו רק 13 גיוסי הון של סטארטאפים ישראלים, בסך כולל של 453 מיליון דולר. מה שמעניין הוא שקרוב למחצית מהסכום הזה הגיע משתי חברות בלבד: חברת הפינטק Capitolis שגייסה 120 מיליון דולר וחברת הסייבר אפווינד שהשלימה סבב גיוס הון נאה של <a href="https://www.geektime.co.il/upwind-raises-300m-series-c/">400 מיליון דולר</a> (כש-100 מיליון דולר מתוכם החודש), זאת לאחר שעל פי דיווחים שונים, סירבה <a href="https://www.geektime.co.il/flash/upwind-declines-sale-to-datadog-at-4b/">להצעת רכישה של Datadog ב-4 מיליארד דולר</a>.</p>
-<p>מלבד שני המגה-גיוסים האלו, החודש נרשם עוד גיוס אחד בלבד של חברה צומחת (סבבי B ואילך) &#8211; כלומר שלושה גיוסים של חברות בוגרות, לעומת 10 גיוסי הון של סטארטאפים צעירים בשלבי סיד ו-A. חשוב לציין לטובה כי סבבי ה-A היו רובם משמעותיים ונעו בין 13 מיליון דולר לסבב ה&quot;נמוך&quot; ביותר (יש שהיו מתפללים לסכום כזה ב-A לפני ימי הבועה של 2021) ועד 40 מיליון דולר.</p>
-<h2>שפל של שלוש שנים</h2>
-<p>גיוסי ההון של הסטארטאפים הישראלים בחודש האחרון היו הנמוכים ביותר שראינו מאז אוקטובר 2023, במהלכו אירע הטבח הנורא, שהשפיע כמובן על מספר הדיווחים על גיוסים. באותו החודש דיווחו 13 סטארטאפים &#8211; כמות זהה לחודש הנוכחי &#8211; על גיוסי הון, בסך כולל של 495 מיליון דולר. שנה לאחר מכן, באוקטובר 2024, זינקו גיוסי ההון ל-900 מיליון דולר, חשוב לציין כי זה היה חודש חריג יחסית, מכיוון שבשנה שעברה שוב צנח המספר. באוקטובר 2025 דיווחו הסטארטאפים הישראלים על גיוסי הון בסך 550 מיליון דולר, אך יותר ממחצית מהסכום הזה &#8211; 300 מיליון דולר &#8211; הגיעו מחברה אחת בלבד, שהפכה אותו לסביר לעומת חריג לרעה.</p>
-<p>קשה להצביע על הסיבה האמיתית לרכבת ההרים הזאת בחודש האחרון, ולא מן הנמנע שמדובר בהשפעות של תקופת החגים, במהלכה האקוסיסטם הישראלי קצת פחות פעיל, ובמקביל, הבחירות שתפסו את תשומת הלב של המדיה, מה שגרם לסטארטאפים לדחות את ההכרזות שלהם. לכן, לא נופתע אם נשמע על גיוסי הון רבים יותר בחודש נובמבר.</p>
-<h2>חגיגה באקזיטים</h2>
-<p>אם בגיוסי ההון רשמנו חודש חלש יחסית &#8211; דווקא בעסקאות המיזוג והרכישה והאקזיטים החודש הזה בלט לטובה. העסקה הגדולה של החודש, והאחרונה שדווחה, היא רכישת חברת המחשוב הקוונטי Classiq &#8211; שרוצה להיות &quot;מיקרוסופט של תחום המחשוב הקוונטי&quot; &#8211; על ידי אינטל ב-2.3 מיליארד דולר. מדובר בעסקה הגדולה ביותר בהיסטוריה של ענף המחשוב הקוונטי בעולם, ורכישה ענקית עבור אינטל שרוצה לשפר אחיזה בתחום.</p>
-<p>עסקת רכישה נוספת היתה של Varonis הישראלית, שנרכשה ביותר מ-6 מיליארד דולר, אך כבר הייתה חברה ציבורית ולכן, אנחנו לא מתייחסים לזה כאקזיט של סטארטאפ שהוא חברה פרטית. עם השלמת הרכישה תחזור ורוניס להיות חברה פרטית כחלק מהרוכשת Proofpoint. בסך הכל רשמנו החודש 10 עסקאות רכישה ומיזוג, מספר גבוה יחסית מבחינת רכישות בחודש אחד, שכללו גם את הרכישה של הסטארטאפ אינפרייז שלא חגג עדיין שנה ב-150 מיליון דולר; העמקת הנוכחות הישראלית של סיילספורס עם רכישת Loops; הכניסה האגרסיבית של Freshworks לשוק הישראלי עם שתי רכישות בשבועיים &#8211; של Torii ו-Robusta; והרכישה של HexAI (לשעבר Ventris), סטארטאפ של יזם בן 25, כשנה לאחר הקמתו.</p>
-<h2>הגיוסים של אוקטובר 2026</h2>
-<p><a href="https://www.geektime.co.il/capitolis-major-new-funding-round/">חד הקרן Capitolis מכריז על גיוס ענק חדש</a></p>
-<p><a href="https://www.geektime.co.il/phantom-gi-percstoma-stoma-funding/">פיתוח ישראלי: דקירה קטנה במקום ניתוח</a></p>
-<p><a href="https://www.geektime.co.il/rein-security-nabs-series-a/">&quot;כולם הסתכלו על קלוד קוד ו-Cursor, ופתאום צץ תחום חדש&quot;: הסטארטאפ שמגייס שוב תוך פחות משנה</a></p>
-<p><a href="https://www.geektime.co.il/pluto-security-raises-42m-seed-and-a-round/">הסטארטאפ Pluto נחשף עכשיו עם גיוסים של 42 מיליון דולר</a></p>
-<p><a href="https://www.geektime.co.il/zenzap-comes-out-of-stealth/">90 שניות ויש לכם אייג'נט: הסטארטאפ הישראלי Zenzap גייס 44 מיליון דולר</a></p>
-<p><a href="https://www.geektime.co.il/high-lander-a-round-2026/">עם השקעה מאיחוד האמירויות: 16 מיליון דולר לטכנולוגיית הרחפנים הישראלית</a></p>
-<p><a href="https://www.geektime.co.il/mave-comes-out-of-stealth/">סטארטאפ ישראלי שנחשף היום עם גיוס גדול טוען: &quot;ה-SOC מת&quot;</a></p>
-<p><a href="https://www.geektime.c;o.il/upwind-nabs-another-100m/">לא עוצרת: Upwind מגייסת עוד 100 מיליון דולר</a></p>
-<p><a href="https://www.geektime.co.il/enso-ai-agents-growth-hacking-funding/">סוכני ה-AI של enso גייסו 15 מיליון דולר כי כל מה שידענו על חיפושים בגוגל כבר לא תופס</a></p>
-<p>בייטס</p>
-<p>מודליו גייסה 17 מיליון דולר לפיתוח ענן חסוי ומאובטח ל-AI</p>
-<p>הסטארטאפ BloomX גייס 13 מיליון דולר בסבב A לטכנולוגיית האבקה המשלבת רובוטיקה ו-AI</p>
-<div>
-<div id="message-list_1792616400000.C01T3GN974N" aria-setsize="-1">הסטארטאפ Uvi נחשף עם גיוס של 7.5 מיליון דולר</div>
-</div>
-<h2>האקזיטים של אוקטובר 2026</h2>
-<p><a href="https://www.geektime.co.il/intel-acquires-classiq-in-biggest-deal-in-quantum-tech-history/">אינטל רוכשת את Classiq הישראלית בכ-2.3 מיליארד דולר</a></p>
-<p><a href="https://www.geektime.co.il/nebius-acquires-inferize-ai-gpu-optimization/">סטארטאפ ישראלי בן 8 חודשים נמכר עכשיו ב-150 מיליון דולר</a></p>
-<p><a href="https://www.geektime.co.il/salesforce-to-acquire-loops/">סיילספורס רוכשת את הסטארטאפ הישראלי Loops</a></p>
-<p><a href="https://www.geektime.co.il/proofpoint-acquires-varonis-cybersecurity-deal/">עסקת ענק: Varonis הישראלית נמכרת ב-6.3 מיליארד דולר</a></p>
-<p><a href="https://www.geektime.co.il/ventris-acquired-by-hex-rays-ai-cybersecurity/">שנה לאחר ההקמה ובלי משקיעים: ישראלי בן 25 מוכר את הסטארטאפ במיליוני דולרים</a></p>
-<p><a href="https://www.geektime.co.il/y-combinator-alumni-elementry-data-acquired/">בוגרי Y Combinator הישראלים מוכרים את הסטארטאפ ביותר מ-40 מיליון דולר</a></p>
-<p><a href="https://www.geektime.co.il/neureality-acquired-by-unconventional/">הסטארטאפ של יוצאי מלאנוקס ואינטל נרכש ע&quot;י חברה אמריקאית בת שנה</a></p>
-<p>Freshworks האמריקאית רכשה את Torii ו-Robusta</p>
-<p>הסטארטאפ Vizby נרכש ע&quot;י Swap Commerce</p>
-<p>The post <a href="https://www.geektime.co.il/october-2026-monthly-funding-roundup/">אקזיטים במיליארדים, שפל בגיוסים</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.geektime.co.il/october-2026-monthly-funding-roundup/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>המסעדן הפך ליזם הייטק וגייס עכשיו 40 מיליון דולר</title>
-		<link>https://www.geektime.co.il/bites-raises-40m-funding/</link>
-					<comments>https://www.geektime.co.il/bites-raises-40m-funding/#comments</comments>
-		
-		<dc:creator><![CDATA[עידן בן טובים]]></dc:creator>
-		<pubDate>Thu, 29 Oct 2026 11:29:56 +0000</pubDate>
-				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
-		<category><![CDATA[כללי]]></category>
-		<category><![CDATA[Bites]]></category>
-		<category><![CDATA[בייטס]]></category>
-		<category><![CDATA[גיוס]]></category>
-		<guid isPermaLink="false">https://www.geektime.co.il/?p=594469</guid>
-
-					<description><![CDATA[<p>מה המסלול הקלאסי ליזם הייטק בישראל? גיוס ל-8200? אולי 81? אולי קריירה בחברת גאמפא ואז הקמה של סטארטאפ עצמאי? ובכן, תשכחו מכל זה, כי זה לא הסיפור של ערן חפץ. חפץ, אם לא ברור מהשם שלו, היה טייס F-16 בחיל האוויר, אבל לאחר השירות הוא הקים וניהל כמה ברים ומסעדות מוכרות מאוד בתל אביב כמו [&#8230;]</p>
-<p>The post <a href="https://www.geektime.co.il/bites-raises-40m-funding/">המסעדן הפך ליזם הייטק וגייס עכשיו 40 מיליון דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<div id="attachment_594575" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-594575" class="size-large wp-image-594575" src="https://cdn.geektime.co.il/wp-content/uploads/2026/10/Bites-1024x682.jpeg" alt="" width="1024" height="682" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/10/Bites-1024x682.jpeg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/10/Bites-300x200.jpeg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/10/Bites-768x512.jpeg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/10/Bites-1536x1024.jpeg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/10/Bites-398x265.jpeg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/10/Bites-793x529.jpeg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/10/Bites.jpeg 2000w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-594575" class="wp-caption-text">מייסדי Bites &#8211; מימין חגי הורוביץ, טל נגלר-אלמוג, ערן חפץ. תמונה: תמוז רחמן</p></div>
-<p>מה המסלול הקלאסי ליזם הייטק בישראל? גיוס ל-8200? אולי 81? אולי קריירה בחברת גאמפא ואז הקמה של סטארטאפ עצמאי? ובכן, תשכחו מכל זה, כי זה לא הסיפור של ערן חפץ.</p>
-<p>חפץ, אם לא ברור מהשם שלו, היה טייס F-16 בחיל האוויר, אבל לאחר השירות הוא הקים וניהל כמה ברים ומסעדות מוכרות מאוד בתל אביב כמו ויקי כריסטינה, ליטל איטלי, ברד סטורי ועוד. שם הוא פגש לראשונה בעיה שמטרידה מאוד מסעדנים ואותה הוא מנסה לפתור עם הסטארטאפ שהקים, Bites, שמודיע היום (ה') על השלמת גיוס של עשרות מיליוני דולרים.</p>
-<h2>כולם מקבלים סרטונים מדויקים</h2>
-<p>בשיחה עם גיקטיים מספר חפץ שבמהלך עבודתו כיזם בתחום המסעדנות, הוא פגש את אותה בעיה כל יום: &quot;עובדים צעירים, תחלופה גבוהה, ואין שום דרך אמיתית להכשיר אותם, לעדכן אותם ולוודא שהם יודעים מה לעשות כשהם מול הלקוח. אחר כך הקמתי חברת נדל&quot;ן, וגיליתי שזו בדיוק אותה בעיה גם באתרי בנייה&quot;, אומר חפץ. &quot;אז הבנתי שזו לא בעיה של מסעדות, זו בעיה של כל מי שעובד רחוק משולחן&quot;. הוא מספר שלאחר שחברה ציבורית רכשה את השליטה בחברת הנדל&quot;ן שלו (&quot;אנשי העיר&quot;), הוא החליט ללכת עד הסוף עם הרעיון שלו. לאחר שפגש את טל נגלר-אלמוג (COO), וחגי הורוביץ (CIO), הוא הבין שיש לו גם את הדרך לשנות את האופן שבו אנשים לומדים.</p>
-<p>Bites מפתחת פלטפורמה המאפשרת לייצר הדרכות מותאמות אישית לעובדים בחברה. המערכת מייצרת את התוכן של ההדרכה, בעוד מנוע מיוחד הופך כל נוהל, מסמך או רעיון לסרטון הדרכה שמדבר בשפת המותג, עם הלוקיישנים, המדים, וכל המוצרים של החברה. כל עובד יכול לקבל את סרטוני ההדרכה בכל ערוץ שהוא עובד בו, בשפה שלו, ובלי צורך להתחבר לאפליקציה או לפורטל. בנוסף, לכל עובד יש מאגר מידע אישי שמאפשר לשאול שאלות בשפה חופשית ולקבל מידע מהמאגר של החברה. המערכת אף מסוגלת להפיק הדרכות ממוקדות לעובדים או סניפים מסוימים שסובלים למשל מירידה בביצועים, ולמדוד את השינוי בתוצאות. &quot;בארגונים עם אלפי עובדי שטח קיים היום נתק כמעט מוחלט. ההנהלה שולחת נהלים, עדכונים והדרכות, אבל אין לה מושג מה מגיע לעובד, מה הוא הבין ומה הוא עושה עם זה. העובד, מצידו, מרגיש שאף אחד לא מדבר איתו&quot;, טוען חפץ.</p>
-<div class="embed-responsive embed-responsive-16by9"><iframe loading="lazy" title="Introducing Bites AI Studio!" width="500" height="281" src="https://www.youtube.com/embed/C_4CrppmtBQ?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-<p>לדברי חפץ, כל שינוי קטן בתפריט, במדיניות או במבצע, מוביל לתוכן קצר ב-Bites שמגיע לכל עובד, בכל סניף ובכל שפה: &quot;זה תהליך שבעבר לקח חודשים. אבל הערך האמיתי הוא במה שקורה אחרי: החברה רואה בזמן אמת איפה יש פערים. היא רואה איזה סניף לא הבין את הנוהל החדש, איזו משמרת מתקשה, ואיפה הידע לא מחלחל. כך היא יכולה להגיב מיד, ולא לגלות את הבעיה רק כשהיא כבר פוגעת בלקוח או במכירות&quot;.</p>
-<p>בינתיים, נראה שיש לחברה כמה לקוחות שא-ו-ל-י שמעתם עליהם כמו Unilever, PepsiCo, Shake Shack, Wynn Resorts, The Venetian ו-Compass Group. בקטנה ככה. חפץ טוען שמה ששכנע את הלקוחות הללו לבחור ב-Bites לא הייתה הטכנולוגיה אלא דווקא המהירות שבה רואים את התוצאות העסקיות: &quot;Bites עולה לאוויר תוך ימים, בלי פרויקט הטמעה ארוך ובלי לשנות לעובדים את שגרת העבודה. הלקוחות שלנו מגיעים בדרך כלל ליותר מ-90% מעורבות תוך פחות משלושה שבועות. מרגע שארגון רואה את זה בתחום אחד, הוא מרחיב לעוד ועוד תחומים&quot;.</p>
-<p><strong>אתה רואה הקבלות מעולם המסעדנות לעולם ההייטק?</strong></p>
-<p><strong>חפץ:</strong> &quot;בשני העולמות אתה חי ומת לפי החוויה של הלקוח, והחוויה הזו נקבעת על ידי אנשים, לא על ידי מצגות. במסעדה, המלצר במשמרת של שישי בערב הוא המותג. בסטארטאפ, כל עובד בצוות הוא המוצר. שני העולמות דורשים מהירות, יכולת לאלתר ונכונות לעבוד קשה כשאף אחד לא רואה. ההבדל הוא בקצב הפידבק. במסעדה אתה יודע כל ערב אם הצלחת: הקופה, הצלחות שחוזרות, הפנים של הסועדים. בהייטק הבנייה ארוכה יותר, ולפעמים לוקח חודשים לדעת אם צדקת. דווקא בגלל זה הניסיון מהמסעדות עזר לי: הוא לימד אותי להקשיב ללקוח מוקדם ולתקן מהר&quot;.</p>
-<h2>אחרי הפיבוט</h2>
-<p>Bites הוקמה ב-2020 וחפץ מספר ששותפיו להקמת הסטארטאפ עסקו 15 שנים בתחום בניית מוצרי הלמידה, ולא הבינו למה הפקה של תכנים שאפשר להסביר בחצי דקה אורכת כשבועיים, וכל זאת במקביל לצמיחה של ה-Reels באינסטגרם וכמובן TikTok. &quot;אחת הלקוחות הראשונות שלנו תיארה אותנו כ-As if TikTok and LMS had a baby&quot;, הוא נזכר. אבל כמובן ש-Bites גם היא מגדירה את הפלטפורמה שלה בימינו כפלטפורמת AI, ולטענת חפץ, בזכות הזינוק בכלים וביכולות שלהם, עולם יצירת התוכן הלימודי לארגונים הפך לעניין של דקות בלי תלות בספקים חיצוניים. כעת, החברה בונה לדבריו את Bites 3.0, הגרסה החדשה של המערכת שתתחבר לכל הנתונים העסקיים של הארגון, ותזהה בעצמה את הביצועים והפערים, ותגיב לכל עובד בדיוק עם מה שהוא צריך באותו הרגע.</p>
-<p>היום (ה'), מכריזה Bites על השלמת סבב גיוס A בהיקף של 40 מיליון דולר בהובלת קרן PeakSpan Capital ובהשתתפות Vertex Ventures, Horizon Capital, Rittenhouse Ventures ו-Lyra Ventures. עד כה גייסה החברה כ-55 מיליון דולר, והיא מעסיקה 30 עובדים במרכז הפיתוח בתל אביב ובניו יורק.</p>
-<p>&nbsp;</p>
-<p>The post <a href="https://www.geektime.co.il/bites-raises-40m-funding/">המסעדן הפך ליזם הייטק וגייס עכשיו 40 מיליון דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.geektime.co.il/bites-raises-40m-funding/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
 		
 		
 			</item>
