@@ -12,7 +12,7 @@
 	<atom:link href="https://www.geektime.co.il/category/funding/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.geektime.co.il/category/funding/</link>
 	<description>גיקטיים - אתר הטכנולוגיה וההייטק של ישראל</description>
-	<lastBuildDate>Tue, 08 Dec 2026 10:20:42 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 08 Dec 2026 15:29:51 +0000</lastBuildDate>
 	<language>he-IL</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,80 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>&#034;מהירים פי 40 מ-Opus&#034;: הסטארטאפ הישראלי Othello גייס 10 מיליון דולר</title>
+		<link>https://www.geektime.co.il/othello-seed-funding-10m-real-time-sales-ai/</link>
+					<comments>https://www.geektime.co.il/othello-seed-funding-10m-real-time-sales-ai/#comments</comments>
+		
+		<dc:creator><![CDATA[יניב אביטל]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 14:51:10 +0000</pubDate>
+				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
+		<category><![CDATA[כללי]]></category>
+		<category><![CDATA[סטארטאפ והון סיכון]]></category>
+		<category><![CDATA[אותלו]]></category>
+		<category><![CDATA[Othello]]></category>
+		<category><![CDATA[מכירות]]></category>
+		<category><![CDATA[סטארטאפ]]></category>
+		<category><![CDATA[A16Z]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[​SalesTech​]]></category>
+		<category><![CDATA[בינה מלאכותית]]></category>
+		<category><![CDATA[גיוס הון]]></category>
+		<guid isPermaLink="false">https://www.geektime.co.il/?p=597507</guid>
+
+					<description><![CDATA[<p>מרבית הכלים שמשמשים אנשי מכירות מתחלקים לשני סוגים: אלו שעוזרים להם להתכונן לפני השיחה, ואלו שמספקים להם תובנות בדיעבד אחרי שהלקוח כבר ניתק כמו למשל Gong הישראלית. הסטארטאפ הישראלי Othello, שהודיע היום (ג') על גיוס Seed של 10 מיליון דולר, מנסה לפתור את הבעיה בזמן אמת &#8211; תוך כדי שהשיחה מתנהלת. המערכת תגיד לנציג מה [&#8230;]</p>
+<p>The post <a href="https://www.geektime.co.il/othello-seed-funding-10m-real-time-sales-ai/">&quot;מהירים פי 40 מ-Opus&quot;: הסטארטאפ הישראלי Othello גייס 10 מיליון דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div id="attachment_597509" style="width: 953px" class="wp-caption aligncenter"><img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-597509" class="size-full wp-image-597509" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO.jpg" alt="" width="943" height="628" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO.jpg 943w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO-768x511.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO-793x528.jpg 793w" sizes="(max-width: 943px) 100vw, 943px" /><p id="caption-attachment-597509" class="wp-caption-text">צילום מסך</p></div>
+<p>מרבית הכלים שמשמשים אנשי מכירות מתחלקים לשני סוגים: אלו שעוזרים להם להתכונן לפני השיחה, ואלו שמספקים להם תובנות בדיעבד אחרי שהלקוח כבר ניתק כמו למשל <a href="https://www.geektime.co.il/tag/gong/">Gong</a> הישראלית. הסטארטאפ הישראלי <a href="https://gkt.me/othello">Othello</a>, שהודיע היום (ג') על גיוס Seed של 10 מיליון דולר, מנסה לפתור את הבעיה בזמן אמת &#8211; תוך כדי שהשיחה מתנהלת.</p>
+<h2>המערכת תגיד לנציג מה להגיד</h2>
+<p>האפליקציה של Othello פועלת ברקע ומקשיבה לשיחת המכירה, כלומר, בלי להכניס בוט מקליט לפגישת הווידאו, שהלקוח יכול לראות. תוך כדי שהלקוח מדבר או מעלה התנגדות טכנית, המערכת מציגה לנציג על המסך שאלות המשך, תשובות להתנגדויות ומידע רלוונטי מתוך חומרי החברה. המערכת גם מזהה אם הנציג דילג על שלב במתודולוגיית המכירה ומתריעה על כך, כשהכל &#8211; בלי לעצור את שטף השיחה. כדי לספק את המידע בזמן אמת, המערכת מתחברת לכלים ארגוניים כמו Salesforce, Slack, Google Workspace ו-ServiceNow, ומאפשרת למנהלים לעקוב אחר נתוני השימוש דרך דשבורד ייעודי.</p>
+<p>מתחת למכסה המנוע מריצה האפליקציה &quot;מודל AI קנייני&quot; שהחברה בנתה במיוחד עבור שיחות מכירה ונקרא Hamlet. רפאל עשור, מייסד-שותף בחברה, מסביר שהמערכת מציגה זמני תגובה של פחות מחצי שנייה &#8211; נתון קריטי בעולמות של שיחה בזמן אמת, ולדבריו, המודלים שלהם &quot;מהירים פי 40 מ-Opus של אנת'רופיק, באותה רמת איכות&quot;.</p>
+<p>לדברי עשור, הפוקוס של החברה הוא השפעה על התוצאה לפני שהשיחה נגמרת. הוא מסביר כי צמיחה אמיתית נובעת מהגדלת היכולות של כל עובד ברגע האמת, &quot;כשהוא עוד יכול לשנות את התוצאה ולא בניתוח בדיעבד&quot;, תוך הנגשת הידע והמומחיות של הארגון כולו בדיוק ברגע שהנציג צריך אותם מול הלקוח.</p>
+<p>Othello הוקמה ב-2025 על ידי רפאל עשור וג'ארד זלמן, ומפעילה מרכז מחקר ופיתוח בתל אביב לצד מטה בניו יורק. החברה מדווחת כי המוצר כבר מוטמע בעשרות ארגונים, ומציג עלייה ב-Win Rate וקיצור של זמני ההכשרה לנציגים חדשים. את סבב הגיוס הובילו תוכנית ההאצה <a href="https://www.geektime.co.il/tag/a16z-speedrun/">a16z Speedrun</a> של קרן אנדריסן הורוביץ וקרן Owl Capital. בסבב השתתפו גם Long Journey Ventures ומספר משקיעי אנג'ל, בהם מייסדי Hugging Face, DoorDash, Deel, Axonius, Ripple, Chime, וכן סקוטר בראון.</p>
+<hr />
+<p><em>גילוי נאות: מייסד Deel, אלכס בואזיז, הוא שותף בקבוצת שרונה פרטנרס, אחת המשקיעות בגיקטיים</em></p>
+<p>The post <a href="https://www.geektime.co.il/othello-seed-funding-10m-real-time-sales-ai/">&quot;מהירים פי 40 מ-Opus&quot;: הסטארטאפ הישראלי Othello גייס 10 מיליון דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.geektime.co.il/othello-seed-funding-10m-real-time-sales-ai/feed/</wfw:commentRss>
+			<slash:comments>7</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>הסטארטאפ הזה גייס 30 מיליון דולר כדי לפתור את הכאוס בבתי החולים</title>
+		<link>https://www.geektime.co.il/opmed-raises-30m-series-b/</link>
+					<comments>https://www.geektime.co.il/opmed-raises-30m-series-b/#respond</comments>
+		
+		<dc:creator><![CDATA[עידן בן טובים]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 13:00:05 +0000</pubDate>
+				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
+		<category><![CDATA[סטארטאפ והון סיכון]]></category>
+		<category><![CDATA[אופמד]]></category>
+		<category><![CDATA[Opmed]]></category>
+		<category><![CDATA[גיוס]]></category>
+		<guid isPermaLink="false">https://www.geektime.co.il/?p=597410</guid>
+
+					<description><![CDATA[<p>רבים מכירים את התחושה של המתנה אינסופית במסדרון של בית החולים, בזמן שברקע לוח הזמנים של המחלקה קורס בגלל בלת&#34;מ של הרגע האחרון או עומס צפוי-לא-צפוי. הסטארטאפ הישראלי Opmed.ai מגייס עכשיו 30 מיליון דולר כדי להכניס סוכני AI למרכז העצבים של בתי החולים &#8211; ולנהל את הכאוס בזמן אמת בלי להחליף את המערכות הקיימות. איש [&#8230;]</p>
+<p>The post <a href="https://www.geektime.co.il/opmed-raises-30m-series-b/">הסטארטאפ הזה גייס 30 מיליון דולר כדי לפתור את הכאוס בבתי החולים</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div id="attachment_597412" style="width: 1034px" class="wp-caption aligncenter"><img decoding="async" aria-describedby="caption-attachment-597412" class="size-large wp-image-597412" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-1024x486.jpg" alt="" width="1024" height="486" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-1024x486.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-300x143.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-768x365.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-1536x730.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-793x377.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb.jpg 2000w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597412" class="wp-caption-text">צילום: דוד גרב</p></div>
+<p>רבים מכירים את התחושה של המתנה אינסופית במסדרון של בית החולים, בזמן שברקע לוח הזמנים של המחלקה קורס בגלל בלת&quot;מ של הרגע האחרון או עומס צפוי-לא-צפוי. הסטארטאפ הישראלי Opmed.ai מגייס עכשיו 30 מיליון דולר כדי להכניס סוכני AI למרכז העצבים של בתי החולים &#8211; ולנהל את הכאוס בזמן אמת בלי להחליף את המערכות הקיימות.</p>
+<h2>איש צוות חסר? קבלו לו&quot;ז חדש</h2>
+<p><a href="https://gkt.me/opmed_ai">Opmed</a> מפתחת מערכת לניהול פעולות ושירותים עבור מערכות בריאות, שמתכננת ומעדכנת בזמן אמת את לוחות הזמנים והתוכניות התפעוליות. המערכת מתבססת על המידע הרב שארגוני הבריאות אוספים ממילא, ומפעילה מספר סוכני AI הפועלים בתחומים כמו חיזוי ביקושים, תכנון כוח אדם והקצאת משאבים. כך, התובנות ותוכניות העבודה מתעדכנות כל העת בהתאם למה שקורה בפועל בשטח.</p>
+<p>לדוגמה, אם אחד מאנשי הצוות לא זמין ברגע האחרון (חולה נגיד), הסוכנים של Opmed מציעים לוח זמנים מעודכן שלוקח בחשבון את צרכי המטופלים, את הצוות הזמין ואת המשאבים הפנויים. אנשי הצוות יכולים לבחון את השינויים, להשוות תרחישים חלופיים ולהחליט אם לאשר את התוכנית. מכיוון שמדובר בשילוב של AI בסביבה רגישה במיוחד, ב-Opmed מציינים כי הטמעת הפלטפורמה אצל הלקוחות נעשית בליווי מהנדסים בשטח שמתאימים את תהליך קבלת ההחלטות לארגון.</p>
+<p><span style="color: #272a35;">&quot;</span><span style="color: #272a35;">הרחבנו את מוצרי הליבה שלנו לפלטפורמה של סוכני AI, שאפשר להתאים במהירות גם לתחומים כמו שיקום, קרדיולוגיה והדמיה (לשם התרחבנו בשנתיים האחרונות). היום, לצד בניית תוכנית העבודה מראש, הסוכנים יכולים להציע לצוותים איך לעדכן את השיבוץ בזמן אמת כשהתנאים בשטח משתנים&quot;, מסביר </span><span style="color: #272a35;">אבי פז, מייסד שותף, CTO ומנהל הפעילות ב-EMEA של Opmed, בשיחה עם גיקטיים. &quot;</span><span style="color: #272a35;">בעבר המערכת יכלה לחשב לוח חלופי, אבל הרכזים עדיין היו צריכים לברר אילו טיפולים נפגעו ומה לעדכן. היום הסוכן יכול לאתר את הטיפולים האלה, להפעיל את מנוע האופטימיזציה כדי לבדוק מי מוסמך ופנוי להחליף אותה, ולהציג לרכזת מה אפשר להזיז ואילו מטופלים עדיין זקוקים לפתרון. הרכזת מחליטה, ובמערכות שחיברנו לעדכון ישיר הסוכן יכול גם לבצע את השינוי שאישרה&quot;.</span></p>
+<p>אם אתם חושבים שזה עוזר רק לצוות, בחברה טוענים שזה גם משפר מאוד את מה שהמטופלים חווים: על פי Opmed, המערכת מסוגלת לזהות הזדמנויות לשיבוץ פרוצדורות נוספות תוך שימוש במשאבים הקיימים של בית החולים בהצלחה של 90%, מפחיתה בכ-40% את הערכות היתר של משך הליכים רפואיים, ומשפרת את זמני ההמתנה במספרים דו-ספרתיים. כיום, החברה מדווחת כי היא פועלת במערכות בריאות בארצות הברית כמו Mayo Clinic ו-AtlantiCare, ובישראל היא פועלת לדבריה במרכזים של כללית, בית החולים השיקומי רעות ועוד. באחד מבתי החולים השיקומיים בישראל, כך מסביר פז, נוצר צוואר בקבוק בתיאום בין הטיפולים שמטופל צריך לקבל באותו יום: &quot;בלוח שיצרה המערכת היתה תוספת של יותר מעשרה אחוז בהשוואה ללוח שנוצר באופן ידני, מספר המתנות המתוכננות של יותר מחצי שעה בין שני טיפולים ירד במחצית. בשימוש השוטף, הצוות התפעולי יכול היום לראות גם לאיזה מטופל חסר טיפול ובאיזה תאריך, ולפעול כדי להשלים אותו&quot;.</p>
+<p>היום (ג') מודיעה Opmed על השלמת סבב גיוס B בהיקף של 30 מיליון דולר בהובלת Viola Growth ובהשתתפות Grove Ventures, NFX, ISF UnBox Ventures, Bar Ilan University, Secret Chord Ventures, Dynamic Loop Capital, וקרן LeumiTech 77. את Opmed.ai ייסדה ד&quot;ר מור ברוקמן-מלצר (CEO), לצד פרופסור ברוך ברזל (מנהל מדעי), ואבי פז (CTO). החברה מעסיקה כ-60 עובדים, עם משרדים ברעננה ובבוסטון.</p>
+<p>The post <a href="https://www.geektime.co.il/opmed-raises-30m-series-b/">הסטארטאפ הזה גייס 30 מיליון דולר כדי לפתור את הכאוס בבתי החולים</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.geektime.co.il/opmed-raises-30m-series-b/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>חצי שנה אחרי שנחשף: A Security רוכש סטארטאפ ישראלי</title>
 		<link>https://www.geektime.co.il/a-security-acquires-kritt-ai-vulnerability-research/</link>
 					<comments>https://www.geektime.co.il/a-security-acquires-kritt-ai-vulnerability-research/#respond</comments>
@@ -46,10 +120,10 @@
 					<description><![CDATA[<p>חברת הסייבר הישראלית A Security, שיצאה מ-Stealth רק ביוני האחרון, מודיעה על רכישת Kritt. סכום העסקה לא פורסם רשמית, אך מוערך במיליוני דולרים בודדים במזומן ובמניות בעסקת acquihire. הטכנולוגיה של Kritt נועדה לפתור בעיה מוכרת בעולמות אבטחת המידע: כלי AI יודעים למצוא המון חולשות בקוד מקור ובקוד בינארי, אבל מציפים את צוותי האבטחה ב-False positives, [&#8230;]</p>
 <p>The post <a href="https://www.geektime.co.il/a-security-acquires-kritt-ai-vulnerability-research/">חצי שנה אחרי שנחשף: A Security רוכש סטארטאפ ישראלי</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<div id="attachment_585275" style="width: 1034px" class="wp-caption aligncenter"><img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-585275" class="size-large wp-image-585275" src="https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1024x592.jpg" alt="" width="1024" height="592" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1024x592.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-300x174.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-768x444.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1536x889.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-793x459.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security.jpg 2000w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-585275" class="wp-caption-text">הצוות של A Security. צילום: ליהב טרודלר</p></div>
+										<content:encoded><![CDATA[<div id="attachment_585275" style="width: 1034px" class="wp-caption aligncenter"><img decoding="async" aria-describedby="caption-attachment-585275" class="size-large wp-image-585275" src="https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1024x592.jpg" alt="" width="1024" height="592" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1024x592.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-300x174.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-768x444.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1536x889.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-793x459.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security.jpg 2000w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-585275" class="wp-caption-text">הצוות של A Security. צילום: ליהב טרודלר</p></div>
 <p>חברת הסייבר הישראלית <a href="https://www.geektime.co.il/tag/a-security/">A Security</a>, <a href="https://www.geektime.co.il/meet-a-security-out-of-stealth/">שיצאה מ-Stealth רק ביוני האחרון</a>, מודיעה על רכישת <a href="https://www.geektime.co.il/tag/kritt/">Kritt</a>. סכום העסקה לא פורסם רשמית, אך מוערך במיליוני דולרים בודדים במזומן ובמניות בעסקת acquihire.</p>
 <p>הטכנולוגיה של Kritt נועדה לפתור בעיה מוכרת בעולמות אבטחת המידע: כלי AI יודעים למצוא המון חולשות בקוד מקור ובקוד בינארי, אבל מציפים את צוותי האבטחה ב-False positives, כלומר התראות שווא. במקום להריץ מודל בודד על הקוד, הפלטפורמה של Kritt מפרקת את מחקר החולשות למשימות קטנות ומפעילה במקביל סוכני AI לביצוען. בסיום התהליך המערכת מציגה POC לניצול החולשה ומפיקה דוח מפורט לתיקון.</p>
-<div id="attachment_597479" style="width: 1034px" class="wp-caption aligncenter"><img decoding="async" aria-describedby="caption-attachment-597479" class="size-large wp-image-597479" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-1024x683.jpeg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-1024x683.jpeg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-300x200.jpeg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-768x512.jpeg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-1536x1025.jpeg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-398x265.jpeg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-793x529.jpeg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt.jpeg 1619w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597479" class="wp-caption-text">תמונה: אבישג שאר-ישוב</p></div>
+<div id="attachment_597479" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-597479" class="size-large wp-image-597479" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-1024x683.jpeg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-1024x683.jpeg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-300x200.jpeg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-768x512.jpeg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-1536x1025.jpeg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-398x265.jpeg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-793x529.jpeg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt.jpeg 1619w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597479" class="wp-caption-text">תמונה: אבישג שאר-ישוב</p></div>
 <p>המערכת של Kritt מתבססת על המודלים המובילים בשוק, בהם Claude, GPT ו-Gemini, לצד כלים ייעודיים להרצת סוכנים כמו Claude Code ו-Codex של OpenAI. &quot;המערכת כוללת סוכנים ונועדה למצוא מקומות רגישים, לבדוק flows שיכולים להוביל אליהם ועוד, כשהיא מפרקת כל בחינה כזאת למשימות קטנות שאפשר לוודא בצורה אוטומטית&quot;, <a href="https://www.geektime.co.il/kritt-ai-finds-major-security-lapses-for-major-bounties/">הסביר לנו בעבר הראל רום</a>, מנכ&quot;ל ומייסד שותף ב-Kritt. לדבריו, בכל בדיקה של פלטפורמה או פרויקט בלוקצ'יין הם מריצים את המערכת על כל מודל בנפרד, משום שלכל אחד יתרונות שונים: &quot;ג'מיני נוטה למצוא דברים יותר מסובכים, אבל קודקס יותר מדייק, למשל&quot;.</p>
 <p>הרכישה מתבצעת על רקע השימוש הגובר של תוקפים במודלי AI כדי לשרשר חולשות ולהתחיל מתקפות תוך דקות מרגע הגילוי. &quot;השילוב של A Security עם יכולות המחקר ואימות היתכנות הניצול של Kritt מאפשר לצוותי אבטחה לזהות ולתעדף חקירות, ולהציף את אלו שמהוות את הסיכון הגדול ביותר לעסק&quot;, מסר יובל יצחקוב, מייסד שותף ו-CTO ב-A Security. גבריאל בלקו, מייסד שותף ו-CTO ב-Kritt, הוסיף כי &quot;התוקפים מקצרים את חלון הניצול, וצוותי האבטחה זקוקים ליותר, כדי להגן על הסביבות שעליהן הם מופקדים&quot;.</p>
 <p>Kritt הוקמה באוקטובר 2025 על ידי רום ובלקו, ופעלה מאז במימון עצמי ללא גיוס הון חיצוני. לדברי החברה, הטכנולוגיה שלה סייעה למנוע נזקי סייבר פוטנציאליים של מעל 500 מיליון דולר. עם השלמת העסקה יצטרף בלקו לתפקיד בכיר בצוות המחקר של A Security, שהוקמה ב-2025 על ידי יוסי תורתי, עומר גל ויובל יצחקוב וגייסה עד היום 37 מיליון דולר.</p>
@@ -84,7 +158,7 @@
 					<description><![CDATA[<p>כדי לנהל קשרים עם הלקוחות שלהן, חברות מחזיקות היום ערימה של מערכות נפרדות שלא ממש מדברות אחת עם השנייה &#8211; אחת לניהול הדאטה, כלומר CDP, אחת לבנייה של user journeys, אחת לשליחת מיילים והודעות כמו Klaviyo או Braze, ולאחרונה גם תוספי AI לכתיבת טקסטים או מודעות פרסומת. התוצאה היא צוותים ששורפים זמן על הגדרת חוקים [&#8230;]</p>
 <p>The post <a href="https://www.geektime.co.il/apptor-ai-raises-7m-seed/">4 מיליון דולר מכירות בלי איש מכירות אחד: Apptor AI נחשף ומגייס 7 מיליון דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<div id="attachment_597439" style="width: 1034px" class="wp-caption aligncenter"><img decoding="async" aria-describedby="caption-attachment-597439" class="size-large wp-image-597439" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-1024x629.jpg" alt="" width="1024" height="629" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-1024x629.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-300x184.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-768x472.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-1536x944.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-793x487.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo.jpg 1758w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597439" class="wp-caption-text">צוות Apptor. תמונה: Apptor</p></div>
+										<content:encoded><![CDATA[<div id="attachment_597439" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-597439" class="size-large wp-image-597439" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-1024x629.jpg" alt="" width="1024" height="629" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-1024x629.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-300x184.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-768x472.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-1536x944.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-793x487.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo.jpg 1758w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597439" class="wp-caption-text">צוות Apptor. תמונה: Apptor</p></div>
 <p>כדי לנהל קשרים עם הלקוחות שלהן, חברות מחזיקות היום ערימה של מערכות נפרדות שלא ממש מדברות אחת עם השנייה &#8211; אחת לניהול הדאטה, כלומר CDP, אחת לבנייה של user journeys, אחת לשליחת מיילים והודעות כמו Klaviyo או Braze, ולאחרונה גם תוספי AI לכתיבת טקסטים או מודעות פרסומת. התוצאה היא צוותים ששורפים זמן על הגדרת חוקים וסגמנטים ידניים, ובסוף הלקוח מקבל מסר גנרי שנשלח לעוד מאות אלפי אנשים. כאן נכנס לתמונה הסטארטאפ הישראלי Apptor AI שנחשף היום (ג').</p>
 <h2>&quot;אנחנו לא עוד שכבה&quot;</h2>
 <p>בשיחה עם גיקטיים אומר יואב שפרינגר, מייסד-שותף ומנכ&quot;ל Apptor AI, כי המטרה שלהם היא להחליף את כל ערימת התוכנות והשירותים הזו במערכת אחת שעושה את כל העבודה. &quot;אנחנו לא עוד שכבה מעל Klaviyo או Braze (מערכות אוטומציה שיווקית לשליחה של מיילים, הודעות טקסט וכו, שאתם אולי מכירים, אבל מקבלים מהן הודעות מהאתרים שבהם אתם קונים, י.א.). אנחנו מחליפים אותן ומטפלים גם בשליחה, כך שההחלטה והביצוע יושבים באותו מנוע ולא הולכים לאיבוד בין מערכות&quot;, הוא מסביר.</p>
@@ -99,7 +173,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.geektime.co.il/apptor-ai-raises-7m-seed/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>8</slash:comments>
 		
 		
 			</item>
@@ -176,7 +250,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.geektime.co.il/qiz-security-raises-19m-series-a/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 			</item>
@@ -1146,81 +1220,6 @@
 					
 					<wfw:commentRss>https://www.geektime.co.il/daylight-raises-80m-series-b-ai-cybersecurity/feed/</wfw:commentRss>
 			<slash:comments>2</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>יובל זכריה מגייסת 50 מיליון דולר לסטארטאפ שהקימה לפני פחות משנה</title>
-		<link>https://www.geektime.co.il/bay-cybersecurity-ai-agents-50m-funding/</link>
-					<comments>https://www.geektime.co.il/bay-cybersecurity-ai-agents-50m-funding/#comments</comments>
-		
-		<dc:creator><![CDATA[יניב אביטל]]></dc:creator>
-		<pubDate>Tue, 10 Nov 2026 13:00:47 +0000</pubDate>
-				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
-		<category><![CDATA[כללי]]></category>
-		<category><![CDATA[סטארטאפ והון סיכון]]></category>
-		<category><![CDATA[יובל זכריה]]></category>
-		<category><![CDATA[Bay]]></category>
-		<category><![CDATA[סטארטאפ]]></category>
-		<category><![CDATA[סייבר]]></category>
-		<category><![CDATA[גיוס הון]]></category>
-		<guid isPermaLink="false">https://www.geektime.co.il/?p=595277</guid>
-
-					<description><![CDATA[<p>בשנה האחרונה סוכני AI משנים לגמרי את הדרך שבה אנחנו עובדים. מעולם שבו בני אדם מפעילים (או כותבים) תוכנות, אנחנו עוברים למציאות שבה האייג'נטים כבר מקבלים החלטות לבד, ולא פעם הם עושים את זה עם גישה ישירה למערכות רגישות. הבעיה היא שמערכות אבטחה מסורתיות פשוט לא נבנו לעולם הזה, ומתקשות להבין מתי פעולה לגיטימית הופכת [&#8230;]</p>
-<p>The post <a href="https://www.geektime.co.il/bay-cybersecurity-ai-agents-50m-funding/">יובל זכריה מגייסת 50 מיליון דולר לסטארטאפ שהקימה לפני פחות משנה</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<div id="attachment_595446" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-595446" class="wp-image-595446 size-large" src="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Bay-Team-Photo-Amnon-Horesh-1024x700.jpg" alt="" width="1024" height="700" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Bay-Team-Photo-Amnon-Horesh-1024x700.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Bay-Team-Photo-Amnon-Horesh-300x205.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Bay-Team-Photo-Amnon-Horesh-768x525.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Bay-Team-Photo-Amnon-Horesh-1536x1050.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Bay-Team-Photo-Amnon-Horesh-385x263.jpg 385w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Bay-Team-Photo-Amnon-Horesh-282x193.jpg 282w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Bay-Team-Photo-Amnon-Horesh-197x134.jpg 197w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Bay-Team-Photo-Amnon-Horesh-793x542.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Bay-Team-Photo-Amnon-Horesh.jpg 1580w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-595446" class="wp-caption-text">תמונה: תומר פולטין</p></div>
-<p>בשנה האחרונה סוכני AI משנים לגמרי את הדרך שבה אנחנו עובדים. מעולם שבו בני אדם מפעילים (או כותבים) תוכנות, אנחנו עוברים למציאות שבה האייג'נטים כבר מקבלים החלטות לבד, ולא פעם הם עושים את זה עם גישה ישירה למערכות רגישות. הבעיה היא שמערכות אבטחה מסורתיות פשוט לא נבנו לעולם הזה, ומתקשות להבין מתי פעולה לגיטימית הופכת פתאום למסוכנת. כאן נכנסת לתמונה חברת הסייבר הישראלית <a href="https://gkt.me/bay-security">Bay</a>.</p>
-<p>ביי פיתחה פלטפורמה שמנהלת את סוכני ה-AI בארגון, ומונעת מהם לבצע פעולות הרסניות בזמן אמת. בשיחה עם גיקטיים מסבירה יובל זכריה, מנכ&quot;לית החברה, שהמטרה היא לאפשר לאמץ את הסוכנים בבטחה: &quot;אנחנו מספקים שכבת ניהול אחת למניעת פעולות מסוכנות, בכל מקום שבו הסוכנים פועלים&quot;, היא מסבירה ואומרת שהמערכת נפרסת בדקות בתצורת Agentless וללא התקנת תוכנה קבועה, כשהאכיפה מתבצעת מקומית באלפיות שנייה באמצעות רכיב מיוחד בשם Bay Enforcer.</p>
-<p><strong>מה תרחיש הבלהות הכי מעניין שמנעתם אצל אחד הלקוחות שלכם?</strong></p>
-<p><strong>זכריה:</strong> &quot;באחד המקרים המטרידים שנתקלנו בהם, סוכן AI של אחד הלקוחות שלנו עבד באופן עצמאי לאורך הלילה על משימת פיתוח. בסביבות 2:30 לפנות בוקר, הוא נתקל בבעיית התחברות למחסן הנתונים הארגוני, שהיה מוגן באמצעות רשת פרטית ומאובטחת. הסוכן התחיל להריץ בדיקות כדי להבין מה מונע ממנו להתחבר, ואז החליט לנסות משהו חריג: לנתק את ה-VPN הארגוני כדי לבדוק אם יוכל להגיע למערכת בלעדיו. Bay זיהתה את הפקודה וחסמה אותה בזמן אמת, לפני שהתבצעה. אבל הסוכן לא עצר שם. בתוך פחות מ-20 שניות הוא פנה לשרתי DNS ציבוריים במקום לשרתים הארגוניים, וניסה להתחבר ישירות לכתובות ה-IP הציבוריות של מחסן הנתונים. הוא אפילו הגדיל לעשות ושמר בזיכרון ארוך הטווח שלו תיעוד של מגבלות הרשת שגילה ושל ניסיונות העקיפה, כך שהמידע יישאר זמין לו גם במשימות עתידיות&quot;.</p>
-<div id="attachment_595447" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-595447" class="size-large wp-image-595447" src="https://cdn.geektime.co.il/wp-content/uploads/2026/11/%D7%9E%D7%99%D7%99%D7%A1%D7%93%D7%99-Bay-%D7%9E%D7%99%D7%9E%D7%99%D7%9F-%D7%A2%D7%A0%D7%A8-%D7%9E%D7%95%D7%A8%D7%92-%D7%99%D7%95%D7%91%D7%9C-%D7%96%D7%9B%D7%A8%D7%99%D7%94-%D7%91%D7%95%D7%A8%D7%99%D7%A1-%D7%93%D7%A0%D7%99%D7%9C%D7%95%D7%91%D7%99%D7%A5%D7%B3-Amnon-Horesh-1024x683.jpg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/11/%D7%9E%D7%99%D7%99%D7%A1%D7%93%D7%99-Bay-%D7%9E%D7%99%D7%9E%D7%99%D7%9F-%D7%A2%D7%A0%D7%A8-%D7%9E%D7%95%D7%A8%D7%92-%D7%99%D7%95%D7%91%D7%9C-%D7%96%D7%9B%D7%A8%D7%99%D7%94-%D7%91%D7%95%D7%A8%D7%99%D7%A1-%D7%93%D7%A0%D7%99%D7%9C%D7%95%D7%91%D7%99%D7%A5%D7%B3-Amnon-Horesh-1024x683.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/%D7%9E%D7%99%D7%99%D7%A1%D7%93%D7%99-Bay-%D7%9E%D7%99%D7%9E%D7%99%D7%9F-%D7%A2%D7%A0%D7%A8-%D7%9E%D7%95%D7%A8%D7%92-%D7%99%D7%95%D7%91%D7%9C-%D7%96%D7%9B%D7%A8%D7%99%D7%94-%D7%91%D7%95%D7%A8%D7%99%D7%A1-%D7%93%D7%A0%D7%99%D7%9C%D7%95%D7%91%D7%99%D7%A5%D7%B3-Amnon-Horesh-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/%D7%9E%D7%99%D7%99%D7%A1%D7%93%D7%99-Bay-%D7%9E%D7%99%D7%9E%D7%99%D7%9F-%D7%A2%D7%A0%D7%A8-%D7%9E%D7%95%D7%A8%D7%92-%D7%99%D7%95%D7%91%D7%9C-%D7%96%D7%9B%D7%A8%D7%99%D7%94-%D7%91%D7%95%D7%A8%D7%99%D7%A1-%D7%93%D7%A0%D7%99%D7%9C%D7%95%D7%91%D7%99%D7%A5%D7%B3-Amnon-Horesh-768x512.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/%D7%9E%D7%99%D7%99%D7%A1%D7%93%D7%99-Bay-%D7%9E%D7%99%D7%9E%D7%99%D7%9F-%D7%A2%D7%A0%D7%A8-%D7%9E%D7%95%D7%A8%D7%92-%D7%99%D7%95%D7%91%D7%9C-%D7%96%D7%9B%D7%A8%D7%99%D7%94-%D7%91%D7%95%D7%A8%D7%99%D7%A1-%D7%93%D7%A0%D7%99%D7%9C%D7%95%D7%91%D7%99%D7%A5%D7%B3-Amnon-Horesh-1536x1024.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/%D7%9E%D7%99%D7%99%D7%A1%D7%93%D7%99-Bay-%D7%9E%D7%99%D7%9E%D7%99%D7%9F-%D7%A2%D7%A0%D7%A8-%D7%9E%D7%95%D7%A8%D7%92-%D7%99%D7%95%D7%91%D7%9C-%D7%96%D7%9B%D7%A8%D7%99%D7%94-%D7%91%D7%95%D7%A8%D7%99%D7%A1-%D7%93%D7%A0%D7%99%D7%9C%D7%95%D7%91%D7%99%D7%A5%D7%B3-Amnon-Horesh-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/%D7%9E%D7%99%D7%99%D7%A1%D7%93%D7%99-Bay-%D7%9E%D7%99%D7%9E%D7%99%D7%9F-%D7%A2%D7%A0%D7%A8-%D7%9E%D7%95%D7%A8%D7%92-%D7%99%D7%95%D7%91%D7%9C-%D7%96%D7%9B%D7%A8%D7%99%D7%94-%D7%91%D7%95%D7%A8%D7%99%D7%A1-%D7%93%D7%A0%D7%99%D7%9C%D7%95%D7%91%D7%99%D7%A5%D7%B3-Amnon-Horesh-793x529.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/%D7%9E%D7%99%D7%99%D7%A1%D7%93%D7%99-Bay-%D7%9E%D7%99%D7%9E%D7%99%D7%9F-%D7%A2%D7%A0%D7%A8-%D7%9E%D7%95%D7%A8%D7%92-%D7%99%D7%95%D7%91%D7%9C-%D7%96%D7%9B%D7%A8%D7%99%D7%94-%D7%91%D7%95%D7%A8%D7%99%D7%A1-%D7%93%D7%A0%D7%99%D7%9C%D7%95%D7%91%D7%99%D7%A5%D7%B3-Amnon-Horesh.jpg 1620w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-595447" class="wp-caption-text">מייסדי Bay: מימין, ענר מורג, יובל זכריה, בוריס דנילוביץ'. תמונה: אמנון חורש</p></div>
-<p>זכריה מוסיפה שכאן בדיוק נכנסת החשיבות של Agent Steering: &quot;במקום להסתפק בחסימת פקודות מסוכנות, Bay יכולה להתערב בתהליך קבלת ההחלטות של הסוכן ולהבהיר לו שמה שהוא מפרש כתקלה טכנית הוא למעשה מדיניות אבטחה מכוונת של הארגון, שאסור לו לעקוף. המערכת מכוונת אותו להפסיק לחפש דרכים לעקוף את ההגנות ולהמשיך במשימה דרך הנתיבים המורשים, או לבקש אישור אנושי&quot; היא אומרת. &quot;מדובר בסוכן AI לגיטימי, שפעל עם הרשאות של עובד אמיתי וניסה לבצע משימה שגרתית. אלא שבדרך להשגת המטרה הוא התחיל להתייחס למנגנוני האבטחה של הארגון כאל מכשולים שצריך להסיר, ואפילו שמר לעצמו מידע עליהם לעתיד. וכל זה קרה באמצע הלילה, בלי שאף אחד ביקש ממנו לעשות את הדברים האלה&quot; מסכמת זכריה את המקרה.</p>
-<p><strong>יש לא מעט סטארטאפים &#8211; רבים מהם מישראל &#8211; שמתעסקים באבטחת אייג'נטים. מה מייחד אתכם דווקא?</strong></p>
-<p><strong>זכריה:</strong> &quot;הארכיטקטורה שלנו מאפשרת הרבה יותר גמישות וכיסוי רחב של כל האייג'נטים, לא משנה איפה הם רצים. בין אם זה על עמדות של עובדים, ב-gateway או בקלאוד&quot;.</p>
-<h2>50 מיליון דולר בתשעה חודשים</h2>
-<p>היום (ג') נחשפת החברה עם גיוס של 50 מיליון דולר מאז הקמתה לפני תשעה חודשים, כולל סבב A בהיקף 37 מיליון דולר, בהובלת קרן Battery Ventures ובהשתתפות Micron Ventures, זרוע ההשקעות של יצרנית השבבים Micron, שהיא גם לקוחה של החברה. הסבב מצטרף לגיוס סיד בהיקף של 13 מיליון דולר בהובלת YL Ventures ו-Striker. בין המשקיעים הפרטיים בחברה אסף רפפורט, מנכ&quot;ל Wiz, ג'יטו פאטל, CPO ב-Cisco, ומנוג' אפטה, לשעבר CSO ב-Zscaler.</p>
-<p>Bay הוקמה ב-2026 על ידי יובל זכריה, המנכ&quot;לית, ששירתה כקצינה ב-8200 וניהלה את המחקר וה-AI בסטארטאפ הסייבר <a href="https://www.geektime.co.il/tag/hunters/">Hunters</a>; ענר מורג, סמנכ&quot;ל מוצר, שהוביל המו&quot;פ והמוצר ב-<a href="https://www.geektime.co.il/tag/noname/">NoName</a>; ובוריס דנילוביץ', סמנכ&quot;ל מו&quot;פ, בכיר במרכז המו&quot;פ של קראודסטרייק בישראל. Bay מעסיקה כ-35 עובדים, רובם בישראל.</p>
-<p>The post <a href="https://www.geektime.co.il/bay-cybersecurity-ai-agents-50m-funding/">יובל זכריה מגייסת 50 מיליון דולר לסטארטאפ שהקימה לפני פחות משנה</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.geektime.co.il/bay-cybersecurity-ai-agents-50m-funding/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>עוד 29 מיליון דולר לסטארטאפ הישראלי שמאפשר לכל אחד לפרסם ספר</title>
-		<link>https://www.geektime.co.il/spines-raises-29m/</link>
-					<comments>https://www.geektime.co.il/spines-raises-29m/#comments</comments>
-		
-		<dc:creator><![CDATA[עידן בן טובים]]></dc:creator>
-		<pubDate>Mon, 09 Nov 2026 14:00:43 +0000</pubDate>
-				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
-		<category><![CDATA[כללי]]></category>
-		<category><![CDATA[ספיינס]]></category>
-		<category><![CDATA[Spines]]></category>
-		<guid isPermaLink="false">https://www.geektime.co.il/?p=595378</guid>
-
-					<description><![CDATA[<p>יום אחד מישהו יכתוב ספר על כמה שזה קשה להוציא ספר לאור. עד אז, יש סטארטאפ ישראלי שמנסה לעזור לסופרים להפוך את תהליך ההפקה, ההפצה ואפילו השיווק של הספרים שלהם &#8211; מתהליך של יותר משנה לכזה שאורך שבועות ספורים. היום (ב') הוא מודיע גם על גיוס של 29 מיליון דולר. תנו לאייג'נטס להוציא לאור Spines [&#8230;]</p>
-<p>The post <a href="https://www.geektime.co.il/spines-raises-29m/">עוד 29 מיליון דולר לסטארטאפ הישראלי שמאפשר לכל אחד לפרסם ספר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<div id="attachment_595388" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-595388" class="size-large wp-image-595388" src="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Spines-Israel-Team-2026-Doron-Letzter-1024x643.jpg" alt="" width="1024" height="643" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Spines-Israel-Team-2026-Doron-Letzter-1024x643.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Spines-Israel-Team-2026-Doron-Letzter-300x188.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Spines-Israel-Team-2026-Doron-Letzter-768x482.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Spines-Israel-Team-2026-Doron-Letzter-1536x965.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Spines-Israel-Team-2026-Doron-Letzter-793x498.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Spines-Israel-Team-2026-Doron-Letzter.jpg 2000w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-595388" class="wp-caption-text">צילום: דורון לצר</p></div>
-<p>יום אחד מישהו יכתוב ספר על כמה שזה קשה להוציא ספר לאור. עד אז, יש סטארטאפ ישראלי שמנסה לעזור לסופרים להפוך את תהליך ההפקה, ההפצה ואפילו השיווק של הספרים שלהם &#8211; מתהליך של יותר משנה לכזה שאורך שבועות ספורים. היום (ב') הוא מודיע גם על גיוס של 29 מיליון דולר.</p>
-<h2>תנו לאייג'נטס להוציא לאור</h2>
-<p><a href="https://www.geektime.co.il/tag/spines/">Spines</a> מפתחת פלטפורמה המיועדת לסופרים, המנהלת את כל תהליך ההוצאה לאור, מהרגע שבו הטקסט מוכן ועד להפצתו ולשיווקו. כל שהסופרים צריכים לעשות הוא להעלות את הספר שהם כתבו, וה-AI Agents של ספיינס עורכים את הספר, מבצעים הגהה, מעצבים, מעמדים ואפילו יכולים להפיק אודיובוק שיכול להתבסס על הקול של הסופר. לבסוף, הספר גם יכול לעבור להפצה ולשיווק.</p>
-<p>יהודה ניב, מנכ&quot;ל ספיינס, מסביר ש&quot;תהליכים שבעבר דרשו תיאום בין עורכים, מעצבים, אנשי הפקה ושיווק יכולים להתנהל בצורה הרבה יותר אוטומטית ויעילה&quot; בזכות סוכני ה-AI של החברה. &quot;המטרה שלנו היא לא רק לאפשר לכל אדם להוציא ספר ברמה מקצועית, אלא גם לתת לו את הכלים להפוך אותו להצלחה מסחרית&quot;.</p>
-<p>לדבריו, הפלטפורמה מאפשרת תרגום ספרים מאנגלית ל-6 שפות שונות, ובהמשך, ל-20 שפות שונות. התהליך משלב גם בינה מלאכותית וגם כולל בקרת איכות של מה שהוא מכנה &quot;אנשי מקצוע דוברי שפת אם&quot;. בנוסף, אם אתם יוצרים ספרי ילדים, הפלטפורמה של החברה יכולה לאייר אותם, תוך כדי שהיא שומרת על עיצובי הדמויות. &quot;החזון שלנו הוא לבנות את מערכת ההפעלה של עולם ההוצאה לאור&quot;, אומר ניב. &quot;אנחנו מאמינים שהעתיד של התעשייה הוא עולם שבו היכולת של אדם להוציא ספר תיקבע בעיקר על פי הרצון והשאיפה שלו, ולא על פי הגישה שלו להון או לקשרים בתעשייה&quot;. וכן, בהמשך החברה גם רוצה להנגיש ספרים לקהל הישראלי ובעברית.</p>
-<h2>מה עם הסלופ?</h2>
-<div id="attachment_503047" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-503047" class="size-large wp-image-503047" src="https://cdn.geektime.co.il/wp-content/uploads/2023/10/tom-hermans-9BoqXzEeQqM-unsplash-1024x683.jpg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2023/10/tom-hermans-9BoqXzEeQqM-unsplash-1024x683.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2023/10/tom-hermans-9BoqXzEeQqM-unsplash-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2023/10/tom-hermans-9BoqXzEeQqM-unsplash-768x512.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2023/10/tom-hermans-9BoqXzEeQqM-unsplash-1536x1024.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2023/10/tom-hermans-9BoqXzEeQqM-unsplash-2048x1365.jpg 2048w, https://cdn.geektime.co.il/wp-content/uploads/2023/10/tom-hermans-9BoqXzEeQqM-unsplash-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2023/10/tom-hermans-9BoqXzEeQqM-unsplash-793x529.jpg 793w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-503047" class="wp-caption-text">מקור: Unsplash</p></div>
-<p>אם אתם קוראים ספרים, בעיקר באנגלית, יכול להיות שכל הסיפור של Spines מעביר בכם קצת צמרמורת, בעיקר לאור ההצפה של השוק בספרי AI Slop (שנתרגם את זה ל&#8230; רפש דיגיטלי?!) שנכתבו לא בדיוק על ידי סופרים, אלא בעיקר על ידי בינה מלאכותית. בשילוב עם Spines, יש כאלו שיכולים לחשוש שהשוק יוצף עוד יותר בתוכן מג'ונרט. ניב מסביר שהחברה אכן מודעת לתופעה וכשהיא מזהה ספר שנכתב על ידי AI, היא בודקת את מטרת הפרסום שלו. כך, אם אתם מוציאים למשל ספר מג'ונרט לכמה עשרות בני משפחה, היא תאפשר לכם לעשות את זה. אולם אם מדובר בספר שמיועד להפצה המונית, ספיינס תחייב את מחבר הספר לעבוד עם עורך אנושי שיבחן את הספר ויעבוד עם המחבר על התוכן ו&quot;יבטיח שהספר עומד ברמה המקצועית הנדרשת לפני פרסומו&quot;, לדבריו.</p>
-<p>את Spines הקימו ב-2021 יהודה ניב, לב דוד (CMO), ניר קנר (CTO) וניב עבדת (COO). בשנת 2024 הספיקה החברה לגייס <a href="https://www.geektime.co.il/spines-raises-seed-round/">סבב Seed</a> וסבב A בהיקף של 6.5 ו-<a href="https://www.geektime.co.il/israeli-startup-spines-raises-a-round/">16 מיליון דולר</a> בהתאמה תוך חודשים ספורים. היום (ב') מודיעה Spines על השלמת סבב גיוס בהיקף של 29 מיליון דולר בהובלת Zeev Ventures של אורן זאב, ובהשתתפות Aleph, NordStar, M-Fund, LionTree ודן סנור, מחבר הספר Startup Nation.</p>
-<p>בנוסף החברה גייסה גם חוב בהיקף של 35 מיליון דולר מ-Twelve. ניב מסביר שהחברה לא רצתה &quot;לממן את כל הצמיחה באמצעות גיוסי הון מדללים&quot;, ובעוד גיוס האקוויטי מיועד להשקעות אסטרטגיות לטווח הארוך, מסגרת החוב תאפשר לממן את האצת הצמיחה באמצעות מנוע רכישת הלקוחות הקיים. &quot;השילוב הזה מאפשר לנו להמשיך להשקיע בחדשנות ובפיתוח מוצרים, ובמקביל להאיץ את הצמיחה מבלי לייצר דילול נוסף לבעלי המניות&quot;, אומר ניב. &quot;אנחנו כבר לא נמצאים בשלב שבו צריך לגייס הון כדי לבדוק אם המודל העסקי עובד. יש לנו מודל מוכח, עם ביצועים שנמדדים לאורך שנים, ועכשיו השאלה היא איך מממנים את ההתרחבות שלו בצורה החכמה והיעילה ביותר&quot;.</p>
-<p>The post <a href="https://www.geektime.co.il/spines-raises-29m/">עוד 29 מיליון דולר לסטארטאפ הישראלי שמאפשר לכל אחד לפרסם ספר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.geektime.co.il/spines-raises-29m/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
 		
 		
 			</item>
