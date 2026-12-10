@@ -12,7 +12,7 @@
 	<atom:link href="https://www.geektime.co.il/category/funding/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.geektime.co.il/category/funding/</link>
 	<description>גיקטיים - אתר הטכנולוגיה וההייטק של ישראל</description>
-	<lastBuildDate>Tue, 08 Dec 2026 15:29:51 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 09:49:34 +0000</lastBuildDate>
 	<language>he-IL</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,37 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>פאלו אלטו רוכשת סטארטאפ ישראלי שנחשף לאחרונה</title>
+		<link>https://www.geektime.co.il/palo-alto-networks-acquires-beacon-security/</link>
+					<comments>https://www.geektime.co.il/palo-alto-networks-acquires-beacon-security/#comments</comments>
+		
+		<dc:creator><![CDATA[אושרי אלקסלסי]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 20:44:40 +0000</pubDate>
+				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
+		<category><![CDATA[Beacon Security]]></category>
+		<category><![CDATA[ביקון סקיוריטי]]></category>
+		<category><![CDATA[פאלו אלטו]]></category>
+		<category><![CDATA[Palo Alto Networks]]></category>
+		<category><![CDATA[פאלו אלטו נטוורקס]]></category>
+		<guid isPermaLink="false">https://www.geektime.co.il/?p=597596</guid>
+
+					<description><![CDATA[<p>ענקית הסייבר האמריקאית Palo Alto Networks השלימה את הרכישה של הסטארטאפ הישראלי Beacon Security. דבר הרכישה לא פורסם, ועל פי הערכות בענף, סכום העסקה מסתכם בכמה מיליוני דולרים. הפלטפורמה שפיתחה ביקון מאפשרת לסוכני אבטחה ייעודיים להצליב מידע ממקורות שונים כדי לזהות תנועה רוחבית, מתקפות המואצות באמצעות AI ושיטות פעולה חדשות של תוקפים (TTPs). לצד הסוכנים [&#8230;]</p>
+<p>The post <a href="https://www.geektime.co.il/palo-alto-networks-acquires-beacon-security/">פאלו אלטו רוכשת סטארטאפ ישראלי שנחשף לאחרונה</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div id="attachment_597597" style="width: 1034px" class="wp-caption aligncenter"><img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-597597" class="size-large wp-image-597597" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-1024x682.jpg" alt="" width="1024" height="682" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-1024x682.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-768x512.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-1536x1024.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-793x529.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo.jpg 1874w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597597" class="wp-caption-text">מקור: Beacon</p></div>
+<p>ענקית הסייבר האמריקאית Palo Alto Networks השלימה את הרכישה של הסטארטאפ הישראלי Beacon Security. דבר הרכישה לא פורסם, ועל פי הערכות בענף, סכום העסקה מסתכם בכמה מיליוני דולרים.</p>
+<p>הפלטפורמה שפיתחה ביקון מאפשרת לסוכני אבטחה ייעודיים להצליב מידע ממקורות שונים כדי לזהות תנועה רוחבית, מתקפות המואצות באמצעות AI ושיטות פעולה חדשות של תוקפים (TTPs). לצד הסוכנים המוכנים, צוותי אבטחה וגורמים נוספים בארגון יכולים לבנות על גבי Beacon סוכנים ותהליכי עבודה משלהם באמצעות תשתית AI פתוחה (open harness), בלי להקים תשתית מאפס ובלי להינעל בתוך מערכת סגורה.</p>
+<p>ביקון הוקמה ב-2024 על ידי גל טל-הוכברג (מנכ&quot;ל), אור מתתיה (CPO) ועידו ישראלי (CTO). שלושת המייסדים הם בוגרי יחידות 8200 ו-81, וטל-הוכברג היה ממייסדי HiredScore, שנמכרה ל-Workday תמורת 520 מיליון דולר, ושימש גם Group CTO ב-Team8. החברה <a href="https://www.geektime.co.il/flash/beacon-security-13m-seed-ai-agents/">נחשפה ביולי האחרון עם גיוס סבב Seed בהיקף 13 מיליון דולר</a> בהובלת קרן Notable Capital ובהשתתפות Holly Ventures, AlphaDrive Ventures, SVCI ו-Jefferies Family Office לצד למעלה מ-60 יזמים ומנהלי אבטחת מידע, בהם מייסדים מ-Talon, Descope, Gem Security, Dig Security ו-Cider Security.</p>
+<p>פאלו אלטו ממשיכה במסע הקניות הישראלי שלה. בפברואר האחרון היא <a href="https://www.geektime.co.il/palo-alto-networks-acquires-koi/">הכריזה על הרכישה של Koi Security במאות מיליוני דולרים</a>, ועל פי מספר דיווחים מהחודש האחרון היא שוקלת עוד רכישות של סטארטאפים ישראלים.</p>
+<p>The post <a href="https://www.geektime.co.il/palo-alto-networks-acquires-beacon-security/">פאלו אלטו רוכשת סטארטאפ ישראלי שנחשף לאחרונה</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.geektime.co.il/palo-alto-networks-acquires-beacon-security/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>&#034;מהירים פי 40 מ-Opus&#034;: הסטארטאפ הישראלי Othello גייס 10 מיליון דולר</title>
 		<link>https://www.geektime.co.il/othello-seed-funding-10m-real-time-sales-ai/</link>
 					<comments>https://www.geektime.co.il/othello-seed-funding-10m-real-time-sales-ai/#comments</comments>
@@ -51,7 +82,7 @@
 					<description><![CDATA[<p>מרבית הכלים שמשמשים אנשי מכירות מתחלקים לשני סוגים: אלו שעוזרים להם להתכונן לפני השיחה, ואלו שמספקים להם תובנות בדיעבד אחרי שהלקוח כבר ניתק כמו למשל Gong הישראלית. הסטארטאפ הישראלי Othello, שהודיע היום (ג') על גיוס Seed של 10 מיליון דולר, מנסה לפתור את הבעיה בזמן אמת &#8211; תוך כדי שהשיחה מתנהלת. המערכת תגיד לנציג מה [&#8230;]</p>
 <p>The post <a href="https://www.geektime.co.il/othello-seed-funding-10m-real-time-sales-ai/">&quot;מהירים פי 40 מ-Opus&quot;: הסטארטאפ הישראלי Othello גייס 10 מיליון דולר</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<div id="attachment_597509" style="width: 953px" class="wp-caption aligncenter"><img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-597509" class="size-full wp-image-597509" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO.jpg" alt="" width="943" height="628" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO.jpg 943w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO-768x511.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO-793x528.jpg 793w" sizes="(max-width: 943px) 100vw, 943px" /><p id="caption-attachment-597509" class="wp-caption-text">צילום מסך</p></div>
+										<content:encoded><![CDATA[<div id="attachment_597509" style="width: 953px" class="wp-caption aligncenter"><img decoding="async" aria-describedby="caption-attachment-597509" class="size-full wp-image-597509" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO.jpg" alt="" width="943" height="628" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO.jpg 943w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO-768x511.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/OTHELLO-793x528.jpg 793w" sizes="(max-width: 943px) 100vw, 943px" /><p id="caption-attachment-597509" class="wp-caption-text">צילום מסך</p></div>
 <p>מרבית הכלים שמשמשים אנשי מכירות מתחלקים לשני סוגים: אלו שעוזרים להם להתכונן לפני השיחה, ואלו שמספקים להם תובנות בדיעבד אחרי שהלקוח כבר ניתק כמו למשל <a href="https://www.geektime.co.il/tag/gong/">Gong</a> הישראלית. הסטארטאפ הישראלי <a href="https://gkt.me/othello">Othello</a>, שהודיע היום (ג') על גיוס Seed של 10 מיליון דולר, מנסה לפתור את הבעיה בזמן אמת &#8211; תוך כדי שהשיחה מתנהלת.</p>
 <h2>המערכת תגיד לנציג מה להגיד</h2>
 <p>האפליקציה של Othello פועלת ברקע ומקשיבה לשיחת המכירה, כלומר, בלי להכניס בוט מקליט לפגישת הווידאו, שהלקוח יכול לראות. תוך כדי שהלקוח מדבר או מעלה התנגדות טכנית, המערכת מציגה לנציג על המסך שאלות המשך, תשובות להתנגדויות ומידע רלוונטי מתוך חומרי החברה. המערכת גם מזהה אם הנציג דילג על שלב במתודולוגיית המכירה ומתריעה על כך, כשהכל &#8211; בלי לעצור את שטף השיחה. כדי לספק את המידע בזמן אמת, המערכת מתחברת לכלים ארגוניים כמו Salesforce, Slack, Google Workspace ו-ServiceNow, ומאפשרת למנהלים לעקוב אחר נתוני השימוש דרך דשבורד ייעודי.</p>
@@ -120,7 +151,7 @@
 					<description><![CDATA[<p>חברת הסייבר הישראלית A Security, שיצאה מ-Stealth רק ביוני האחרון, מודיעה על רכישת Kritt. סכום העסקה לא פורסם רשמית, אך מוערך במיליוני דולרים בודדים במזומן ובמניות בעסקת acquihire. הטכנולוגיה של Kritt נועדה לפתור בעיה מוכרת בעולמות אבטחת המידע: כלי AI יודעים למצוא המון חולשות בקוד מקור ובקוד בינארי, אבל מציפים את צוותי האבטחה ב-False positives, [&#8230;]</p>
 <p>The post <a href="https://www.geektime.co.il/a-security-acquires-kritt-ai-vulnerability-research/">חצי שנה אחרי שנחשף: A Security רוכש סטארטאפ ישראלי</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<div id="attachment_585275" style="width: 1034px" class="wp-caption aligncenter"><img decoding="async" aria-describedby="caption-attachment-585275" class="size-large wp-image-585275" src="https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1024x592.jpg" alt="" width="1024" height="592" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1024x592.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-300x174.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-768x444.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1536x889.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-793x459.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security.jpg 2000w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-585275" class="wp-caption-text">הצוות של A Security. צילום: ליהב טרודלר</p></div>
+										<content:encoded><![CDATA[<div id="attachment_585275" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-585275" class="size-large wp-image-585275" src="https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1024x592.jpg" alt="" width="1024" height="592" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1024x592.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-300x174.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-768x444.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1536x889.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-793x459.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security.jpg 2000w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-585275" class="wp-caption-text">הצוות של A Security. צילום: ליהב טרודלר</p></div>
 <p>חברת הסייבר הישראלית <a href="https://www.geektime.co.il/tag/a-security/">A Security</a>, <a href="https://www.geektime.co.il/meet-a-security-out-of-stealth/">שיצאה מ-Stealth רק ביוני האחרון</a>, מודיעה על רכישת <a href="https://www.geektime.co.il/tag/kritt/">Kritt</a>. סכום העסקה לא פורסם רשמית, אך מוערך במיליוני דולרים בודדים במזומן ובמניות בעסקת acquihire.</p>
 <p>הטכנולוגיה של Kritt נועדה לפתור בעיה מוכרת בעולמות אבטחת המידע: כלי AI יודעים למצוא המון חולשות בקוד מקור ובקוד בינארי, אבל מציפים את צוותי האבטחה ב-False positives, כלומר התראות שווא. במקום להריץ מודל בודד על הקוד, הפלטפורמה של Kritt מפרקת את מחקר החולשות למשימות קטנות ומפעילה במקביל סוכני AI לביצוען. בסיום התהליך המערכת מציגה POC לניצול החולשה ומפיקה דוח מפורט לתיקון.</p>
 <div id="attachment_597479" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-597479" class="size-large wp-image-597479" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-1024x683.jpeg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-1024x683.jpeg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-300x200.jpeg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-768x512.jpeg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-1536x1025.jpeg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-398x265.jpeg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt-793x529.jpeg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Kritt.jpeg 1619w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597479" class="wp-caption-text">תמונה: אבישג שאר-ישוב</p></div>
@@ -1177,48 +1208,6 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.geektime.co.il/dreeze-raises-33m-seed-funding-cloud-recovery/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>גיוס של 80 מיליון דולר לסטארטאפ הישראלי שמגן על Lovable ו-LastPass</title>
-		<link>https://www.geektime.co.il/daylight-raises-80m-series-b-ai-cybersecurity/</link>
-					<comments>https://www.geektime.co.il/daylight-raises-80m-series-b-ai-cybersecurity/#comments</comments>
-		
-		<dc:creator><![CDATA[יניב אביטל]]></dc:creator>
-		<pubDate>Tue, 10 Nov 2026 14:31:48 +0000</pubDate>
-				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
-		<category><![CDATA[כללי]]></category>
-		<category><![CDATA[סטארטאפ והון סיכון]]></category>
-		<category><![CDATA[דיילייט]]></category>
-		<category><![CDATA[Daylight]]></category>
-		<category><![CDATA[סטארטאפ]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[Goldman Sachs]]></category>
-		<category><![CDATA[אבטחת מידע]]></category>
-		<category><![CDATA[סייבר]]></category>
-		<category><![CDATA[גיוס הון]]></category>
-		<guid isPermaLink="false">https://www.geektime.co.il/?p=595520</guid>
-
-					<description><![CDATA[<p>בדיוק שנה עברה מאז שחברת הסייבר הישראלית Daylight הודיעה על סבב הגיוס הקודם שלה, והיום (ג') היא חושפת גיוס גדול נוסף. עכשיו מודיע הסטארטאפ על השלמת סבב B בגובה 80 מיליון דולר בהובלת Goldman Sachs ובהשתתפות משקיעה חדשה, Okta Ventures, לצד הקרנות הקיימות Vintage Partners, Craft Ventures, Bain Capital ו-Maple Capital. הגיוס הנוכחי מביא את [&#8230;]</p>
-<p>The post <a href="https://www.geektime.co.il/daylight-raises-80m-series-b-ai-cybersecurity/">גיוס של 80 מיליון דולר לסטארטאפ הישראלי שמגן על Lovable ו-LastPass</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<div id="attachment_595523" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-595523" class="size-large wp-image-595523" src="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Daylight-Team-1024x683.jpg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Daylight-Team-1024x683.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Daylight-Team-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Daylight-Team-768x512.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Daylight-Team-1536x1025.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Daylight-Team-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Daylight-Team-793x529.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Daylight-Team.jpg 1619w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-595523" class="wp-caption-text">צוות Daylight. תמונה: Daylight</p></div>
-<p>בדיוק שנה עברה מאז שחברת הסייבר הישראלית <a href="https://www.geektime.co.il/tag/daylight/">Daylight</a> הודיעה על <a href="https://www.geektime.co.il/daylight-raises-another-33m-series-a/">סבב הגיוס הקודם שלה</a>, והיום (ג') היא חושפת גיוס גדול נוסף. עכשיו מודיע הסטארטאפ על השלמת סבב B בגובה 80 מיליון דולר בהובלת Goldman Sachs ובהשתתפות משקיעה חדשה, Okta Ventures, לצד הקרנות הקיימות Vintage Partners, Craft Ventures, Bain Capital ו-Maple Capital. הגיוס הנוכחי מביא את סך ההון של החברה ל-120 מיליון דולר.</p>
-<h2>תנו לסוכנים לנהל את עבודת האבטחה</h2>
-<p style="direction: rtl;">Aura, הפלטפורמה שפיתחה Daylight, לא זורקת על המשתמשים עוד כלי שהם צריכים ללמוד ולנהל בעצמם. במקום, היא נותנת לסוכני ה-AI לבצע את רוב עבודת הזיהוי, התחקור והניטרול של התוקפים, כשעל פי החברה, הפלטפורמה מאפשרת לתחקר אירועי אבטחה בשפה טבעית ולנטרל איומים בתוך דקות ספורות. המהנדסים (האמיתיים הפעם) של Daylight נכנסים לתמונה רק כדי לפקח, לקסטם את הסוכנים בהתאם לנהלים בכל ארגון ולקבל החלטות מורכבות.</p>
-<p>מעבר להגנה הרגילה על הרשת הארגונית, המוצר של החברה מגן גם על השימוש של הארגון עצמו בפלטפורמות AI שונות. אלדד רודיק, סמנכ&quot;ל הטכנולוגיות (CTO) של הסטארטאפ, מביא בשיחה עם גיקטיים את חברת Miro כלקוחה בולטת: &quot;כמו הרבה חברות, Miro מאמצת AI בקצב מהיר, וזה פותח סוגים חדשים של סיכונים &#8211; prompt injection, שרתי MCP מסוכנים ופעילות חריגה של סוכני AI&quot;. רודיק מסביר שהמערכת שלהם חוקרת את האיומים הללו כחלק מתהליך ה-MDR המלא, תוך שילוב הקשרים מתוך endpoints, ענן ויישומי SaaS של הארגון.</p>
-<h2>בין הלקוחות: Lovable ו-LastPass</h2>
-<p>Daylight הוקמה ב-2025 על ידי שפירא ורודיק, יוצאי יחידת מודיעין ויזמים, שעבדו יחד בימיו הראשונים של סטארטאפ הסייבר Torq. כיום דיילייט מעסיקה כ-80 עובדים, מתוכם 43 בישראל, כשבין לקוחותיה נמנות חברות כמו Lovable ו-LastPass.</p>
-<div id="attachment_595525" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-595525" class="size-large wp-image-595525" src="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Daylight-Founders-1024x782.jpg" alt="" width="1024" height="782" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Daylight-Founders-1024x782.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Daylight-Founders-300x229.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Daylight-Founders-768x586.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Daylight-Founders-793x605.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Daylight-Founders.jpg 1415w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-595525" class="wp-caption-text">הפאונדרים של Daylight. תמונה: Daylight</p></div>
-<p>חגי שפירא, שותף מייסד ומנכ&quot;ל החברה, מסביר לנו שהטיימינג של הגיוס נובע מהביקוש מהשוק וקצב הצמיחה. לדברי שפירא, יש פה כרגע הזדמנות חד-פעמית, מכיוון שמתקפות מבוססות AI משנות את כללי המשחק עבור מגינים ותוקפים כאחד. הוא מוסיף כי &quot;ארגונים צריכים מישהו שיעשה בשבילם את עבודת האבטחה, לא עוד כלי שהם צריכים להפעיל בעצמם. הגיוס מאפשר לנו לרוץ מהר יותר לעבר ההזדמנות הזו&quot;.</p>
-<p><strong>איך משפיעה עליכם התפתחות מודלי ה-AI של חברות כמו אנת'רופיק ו-OpenAI, שמציגים יכולות סייבר מתקדמות? לא גורם לכם לשקול בכובד ראש הצעות רכישה?</strong></p>
-<p><strong>שפירא:</strong> &quot;אנחנו נהנים מכל קפיצה ביכולות של המודלים. ככל שהם חזקים יותר, אנחנו יכולים לספק עבודת אבטחה איכותית בסקייל גדול יותר. אבל מודל חזק לבדו לא מגן על ארגון&#8230; אותה התקדמות גם מחמשת את התוקפים, ולכן הצורך בהגנה מהירה רק גדל. אנחנו לא שוקלים מכירה. גייסנו את הסבב הזה כדי לכבוש את השוק ולהתחרות ישירות בשחקנים הגדולים ביותר בו: חברות שירותי האבטחה והייעוץ המסורתיות&quot;.</p>
-<p>The post <a href="https://www.geektime.co.il/daylight-raises-80m-series-b-ai-cybersecurity/">גיוס של 80 מיליון דולר לסטארטאפ הישראלי שמגן על Lovable ו-LastPass</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.geektime.co.il/daylight-raises-80m-series-b-ai-cybersecurity/feed/</wfw:commentRss>
 			<slash:comments>2</slash:comments>
 		
 		
