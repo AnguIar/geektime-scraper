@@ -12,7 +12,7 @@
 	<atom:link href="https://www.geektime.co.il/category/funding/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.geektime.co.il/category/funding/</link>
 	<description>גיקטיים - אתר הטכנולוגיה וההייטק של ישראל</description>
-	<lastBuildDate>Thu, 10 Dec 2026 09:49:34 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 11 Dec 2026 10:11:00 +0000</lastBuildDate>
 	<language>he-IL</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -42,11 +42,11 @@
 		<category><![CDATA[פאלו אלטו נטוורקס]]></category>
 		<guid isPermaLink="false">https://www.geektime.co.il/?p=597596</guid>
 
-					<description><![CDATA[<p>ענקית הסייבר האמריקאית Palo Alto Networks השלימה את הרכישה של הסטארטאפ הישראלי Beacon Security. דבר הרכישה לא פורסם, ועל פי הערכות בענף, סכום העסקה מסתכם בכמה מיליוני דולרים. הפלטפורמה שפיתחה ביקון מאפשרת לסוכני אבטחה ייעודיים להצליב מידע ממקורות שונים כדי לזהות תנועה רוחבית, מתקפות המואצות באמצעות AI ושיטות פעולה חדשות של תוקפים (TTPs). לצד הסוכנים [&#8230;]</p>
+					<description><![CDATA[<p>ענקית הסייבר האמריקאית Palo Alto Networks השלימה את הרכישה של הסטארטאפ הישראלי Beacon Security. דבר הרכישה לא פורסם, ועל פי הערכות בענף, סכום העסקה מסתכם בעשרות מיליוני דולרים. הפלטפורמה שפיתחה ביקון מאפשרת לסוכני אבטחה ייעודיים להצליב מידע ממקורות שונים כדי לזהות תנועה רוחבית, מתקפות המואצות באמצעות AI ושיטות פעולה חדשות של תוקפים (TTPs). לצד הסוכנים [&#8230;]</p>
 <p>The post <a href="https://www.geektime.co.il/palo-alto-networks-acquires-beacon-security/">פאלו אלטו רוכשת סטארטאפ ישראלי שנחשף לאחרונה</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
 ]]></description>
 										<content:encoded><![CDATA[<div id="attachment_597597" style="width: 1034px" class="wp-caption aligncenter"><img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-597597" class="size-large wp-image-597597" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-1024x682.jpg" alt="" width="1024" height="682" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-1024x682.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-768x512.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-1536x1024.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-793x529.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo.jpg 1874w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597597" class="wp-caption-text">מקור: Beacon</p></div>
-<p>ענקית הסייבר האמריקאית Palo Alto Networks השלימה את הרכישה של הסטארטאפ הישראלי Beacon Security. דבר הרכישה לא פורסם, ועל פי הערכות בענף, סכום העסקה מסתכם בכמה מיליוני דולרים.</p>
+<p>ענקית הסייבר האמריקאית Palo Alto Networks השלימה את הרכישה של הסטארטאפ הישראלי Beacon Security. דבר הרכישה לא פורסם, ועל פי הערכות בענף, סכום העסקה מסתכם בעשרות מיליוני דולרים.</p>
 <p>הפלטפורמה שפיתחה ביקון מאפשרת לסוכני אבטחה ייעודיים להצליב מידע ממקורות שונים כדי לזהות תנועה רוחבית, מתקפות המואצות באמצעות AI ושיטות פעולה חדשות של תוקפים (TTPs). לצד הסוכנים המוכנים, צוותי אבטחה וגורמים נוספים בארגון יכולים לבנות על גבי Beacon סוכנים ותהליכי עבודה משלהם באמצעות תשתית AI פתוחה (open harness), בלי להקים תשתית מאפס ובלי להינעל בתוך מערכת סגורה.</p>
 <p>ביקון הוקמה ב-2024 על ידי גל טל-הוכברג (מנכ&quot;ל), אור מתתיה (CPO) ועידו ישראלי (CTO). שלושת המייסדים הם בוגרי יחידות 8200 ו-81, וטל-הוכברג היה ממייסדי HiredScore, שנמכרה ל-Workday תמורת 520 מיליון דולר, ושימש גם Group CTO ב-Team8. החברה <a href="https://www.geektime.co.il/flash/beacon-security-13m-seed-ai-agents/">נחשפה ביולי האחרון עם גיוס סבב Seed בהיקף 13 מיליון דולר</a> בהובלת קרן Notable Capital ובהשתתפות Holly Ventures, AlphaDrive Ventures, SVCI ו-Jefferies Family Office לצד למעלה מ-60 יזמים ומנהלי אבטחת מידע, בהם מייסדים מ-Talon, Descope, Gem Security, Dig Security ו-Cider Security.</p>
 <p>פאלו אלטו ממשיכה במסע הקניות הישראלי שלה. בפברואר האחרון היא <a href="https://www.geektime.co.il/palo-alto-networks-acquires-koi/">הכריזה על הרכישה של Koi Security במאות מיליוני דולרים</a>, ועל פי מספר דיווחים מהחודש האחרון היא שוקלת עוד רכישות של סטארטאפים ישראלים.</p>
@@ -479,7 +479,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.geektime.co.il/ora-seed-and-a-series-with-75m/feed/</wfw:commentRss>
-			<slash:comments>11</slash:comments>
+			<slash:comments>12</slash:comments>
 		
 		
 			</item>
