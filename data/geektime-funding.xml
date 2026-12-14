@@ -12,7 +12,7 @@
 	<atom:link href="https://www.geektime.co.il/category/funding/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.geektime.co.il/category/funding/</link>
 	<description>גיקטיים - אתר הטכנולוגיה וההייטק של ישראל</description>
-	<lastBuildDate>Fri, 11 Dec 2026 10:11:00 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 14 Dec 2026 12:13:30 +0000</lastBuildDate>
 	<language>he-IL</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,45 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>אחרי שסירב לאקזיט, סטארטאפ הקוונטום הישראלי חושף סבב גיוס חדש</title>
+		<link>https://www.geektime.co.il/quamcore-raises-34m/</link>
+					<comments>https://www.geektime.co.il/quamcore-raises-34m/#comments</comments>
+		
+		<dc:creator><![CDATA[אושרי אלקסלסי]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 12:00:01 +0000</pubDate>
+				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
+		<category><![CDATA[סטארטאפ והון סיכון]]></category>
+		<category><![CDATA[קוואמקור]]></category>
+		<category><![CDATA[QuamCore]]></category>
+		<category><![CDATA[מחשב קוונטי]]></category>
+		<category><![CDATA[גיוס]]></category>
+		<category><![CDATA[גיוס הון]]></category>
+		<guid isPermaLink="false">https://www.geektime.co.il/?p=597848</guid>
+
+					<description><![CDATA[<p>הפידים שלכם כנראה היו מלאים במילה &#34;קוונטי&#34; בשבועיים האחרונים, בעיקר סביב הצפנה פוסט-קוונטית &#8211; על רקע הגילויים של מעבדות ה-AI והחשש משבירת שיטות הצפנה קריטיות. סטארטאפ ישראלי בתחום הקוונטים, שרוצה להכניס מחשבים קוונטיים קטנים למקרר, חושף היום סבב גיוס וכבר מגלה שוויתר על הצעות רכישה. איך מכניסים מיליון קיוביטים למקרר אחד? כדי שמחשב קוונטי יפתור [&#8230;]</p>
+<p>The post <a href="https://www.geektime.co.il/quamcore-raises-34m/">אחרי שסירב לאקזיט, סטארטאפ הקוונטום הישראלי חושף סבב גיוס חדש</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[<div id="attachment_541862" style="width: 1034px" class="wp-caption aligncenter"><img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-541862" class="size-large wp-image-541862" src="https://cdn.geektime.co.il/wp-content/uploads/2025/03/chip-closeup-transparent-IS-1024x771.jpg" alt="" width="1024" height="771" srcset="https://cdn.geektime.co.il/wp-content/uploads/2025/03/chip-closeup-transparent-IS-1024x771.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2025/03/chip-closeup-transparent-IS-300x226.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2025/03/chip-closeup-transparent-IS-768x578.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2025/03/chip-closeup-transparent-IS-1536x1157.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2025/03/chip-closeup-transparent-IS-2048x1543.jpg 2048w, https://cdn.geektime.co.il/wp-content/uploads/2025/03/chip-closeup-transparent-IS-793x597.jpg 793w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-541862" class="wp-caption-text">מקור: QuamCore</p></div>
+<p>הפידים שלכם כנראה היו מלאים במילה &quot;קוונטי&quot; בשבועיים האחרונים, בעיקר סביב הצפנה פוסט-קוונטית &#8211; על רקע הגילויים של מעבדות ה-AI והחשש משבירת שיטות הצפנה קריטיות. סטארטאפ ישראלי בתחום הקוונטים, שרוצה להכניס מחשבים קוונטיים קטנים למקרר, חושף היום סבב גיוס וכבר מגלה שוויתר על הצעות רכישה.</p>
+<h2>איך מכניסים מיליון קיוביטים למקרר אחד?</h2>
+<p>כדי שמחשב קוונטי יפתור בעיות אמיתיות, הוא נדרש להכיל לפחות מיליון קיוביטים. וגם עם הטכנולוגיה המובילה בשוק כיום, בניית מחשב כזה תדרוש חיבור של מאות מקררים קריוגניים השומרים על טמפרטורה אחידה (Cryostat), תעלה מיליארדי דולרים (וזה לפני חשבון החשמל) והמחשב עצמו יהיה בגודל של מגרש כדורגל. &quot;Quamcore פיתח טכנולוגיה שמאפשרת ליישם מחשב שלם של מיליון קיוביטים בגודל של קוביה של 50 סמ&quot;ק, בתוך מקרר קריוגני אחד בלבד&quot;, הסביר לנו בעבר אלון כהן מנכ&quot;ל ואחד ממייסדי קוואמקור, &quot;מעבר להורדה של העלות, הורדת ההספק והורדת המחיר בסדרי גודל רבים ממליארדי ומאות מיליוני דולרים למיליון דולר, הטכנולוגיה שלנו היא סקיילבילית מטבעה, ולכן פשוטה יותר לבנייה ומאפשרת להוריד סיבוכים ואתגרים רבים, כמו הצורך בלייצר חיבורים קוונטיים בין מקררים&quot;.</p>
+<p>ב-QuamCore פיתחו ארכיטקטורה חדשה למחשבים קוונטיים שבבסיסה בקרים דיגיטליים מבוססי מוליכי-על, שמתחברים ישירות לקיוביטים. &quot;אנו שולטים על הקיוביטים מתוך המקרר, לעומת הגישה הרווחת כיום שבה ישנו בקר שליטה אנלוגי מחוץ למקרר. העובדה שהכנסנו את הבקר הדיגיטלי להיות אינטגרטיבי עם הקיוביטים מאפשרת להוריד בשלושה סדרי גודל את כמות הכבלים הנדרשים לפעולה הזו, ולכן מאפשרת להכניס מיליון קיוביטים במקרר בודד&quot;, הסביר כהן. לדבריו, הבקר החדש שפיתחו דרש פתרון של עשרות בעיות מורכבות מכיוון שהיצירה של הבקר בטכנולוגיה סטנדרטית תצרוך כמות אדירה של אנרגיה – גבוהה מזו המותרת בתוך המקרר מבלי לפגוע בקיוביטים. לדבריו, במהלך תהליך הפיתוח רשמה החברה שורה של פטנטים על הפיתוחים שלהם &#8211; מהרכיב הבודד ועד לארכיטקטורה כולה.</p>
+<p>&quot;מאז הגיוס הקודם עברנו מתכנון לחומרה אמיתית&quot;, מספר כהן בשיחה עם גיקטיים, ומוסיף כי &quot;שבבי קיוביטים שתכננו וארזנו כבר עובדים במעבדה שלנו, ושבבי הבקרה שלנו, שיוצרו במפעל SkyWater בארה&quot;ב, נמצאים אצלנו במדידות&quot;. לדבריו, בחברה פיתחו גם שיטה לתיקון שגיאות שצפויה לצמצם משמעותית את מספר הקיוביטים שיצטרכו להקדיש למשימה. בעקבות ההתקדמות בפיתוח מתכננים כעת בקוואמקור להפעיל מחשב קוונטי עם 128 קיוביטים כבר בסוף 2027 &#8211; שלוש שנים מוקדם מהמתוכנן. ומה קורה בשלב הבא? לדברי כהן, ב-2028 מתכננים בחברה להגיע ל-4,000 קיוביטים, שנה לאחר מכן ל-65 אלף וב-2030 למיליון. או כמו שמנסח את זה כהן, &quot;בנוי למיליון קיוביטים, שימושי כבר בעשרות אלפים&quot;.</p>
+<h2>&quot;זכינו להצעות דומות, עדיין לא בסכומים כאלו&quot;</h2>
+<p>בסוף אוקטובר נחשפה <a href="https://www.geektime.co.il/intel-acquires-classiq-in-biggest-deal-in-quantum-tech-history/">רכישת הסטארטאפ הישראלי Classiq על ידי אינטל בעסקה המוערכת בכ-2.3 מיליארד דולר</a>, וכהן מסר שגם קוואמקור קיבלה הצעות רכישה. &quot;זכינו להצעות דומות, עדיין לא בסכומים כאלו, לא יכול לפרט מעבר לזה&quot;, אומר לנו כהן. לדבריו, היזמים סירבו להצעות דווקא מכיוון שהם מפתחים את כל המחשב, מהקיוביט ועד התוכנה, ורואים בכך הזדמנות &quot;להקים משהו אמיתי וגדול באמת&quot;.</p>
+<p>אבל למי בדיוק מוכרים מחשב קוונטי שלם? לדברי כהן, בקוואמקור מכוונים תחילה לממשלות, לתוכניות לאומיות למחשוב קוונטי ולמרכזי מחשוב-על, ובהמשך גם לחברות בתחומי התרופות, החומרים והפיננסים. &quot;חתמנו כבר חוזים ראשונים, ואנחנו בשיחות עם גופים ממשלתיים ומרכזי מחשוב&quot;, הוא מוסיף, מבלי לחשוף את זהות הלקוחות.</p>
+<p>על רקע <a href="https://www.geektime.co.il/big-tech-nsa-urge-post-quantum-cryptography-migration/">המחקרים האחרונים של אנת'רופיק בתחום ההצפנה הפוסט-קוונטית</a>, שאלנו את כהן אם הוא מרגיש שינוי גם בפניות שמגיעות לקוואמקור. חשוב כמובן לסייג שהגילוי של קלוד עדיין רחוק מאוד מלאפשר פיצוח של תקני ההצפנה הפוסט-קוונטית הקיימים, אך הוביל לשיח משמעותי בנושא. להערכת כהן, היקף המחשוב הקוונטי שיידרש לכך כיום לא יהיה בהישג יד בעשור הקרוב, אבל הוא לא פוסל את האפשרות שפריצות דרך נוספות יצמצמו אותו משמעותית. &quot;מה שבטוח, כל מדינה מבינה יותר מתמיד שהיא רוצה להיות בצד שמחזיק ביכולת של מחשוב קוונטי. מהמעט שאני יכול לפרט, אנחנו רואים את זה בשיח ועניין ממשקיעים וגורמי ממשל שפונים אלינו בנושא&quot;, אמר לנו.</p>
+<h2>כ-69 מיליון דולר מאז ההקמה</h2>
+<p>את QuamCore הקימו ב-2022 אלון כהן, שהיה ממייסדי קבוצת הרדאר EyeC במובילאיי, פרופ' שי הכהן-גורג'י מהטכניון (CTO) ופרופ' סרג' רוזנבלום ממכון ויצמן (המדען הראשי). החברה מעסיקה 27 עובדים, 24 מהם בישראל והיתר בארה&quot;ב. היום היא חושפת סבב גיוס של 34 מיליון דולר בהובלת קרן Aleph ובהשתתפות שתי משקיעות חדשות, Deep Insight ו-Aliya Capital Partners, לצד המשקיעים הקיימים: Sentinel Global, Viola Ventures, Earth &amp; Beyond Ventures, Rhodium, F Capital, Qbeat, IDA Venture Partners, Surround Ventures, Q Fund ו-Deep33. מאז הקמתה גייסה קוואמקור כ-69 מיליון דולר.</p>
+<p>The post <a href="https://www.geektime.co.il/quamcore-raises-34m/">אחרי שסירב לאקזיט, סטארטאפ הקוונטום הישראלי חושף סבב גיוס חדש</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.geektime.co.il/quamcore-raises-34m/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>פאלו אלטו רוכשת סטארטאפ ישראלי שנחשף לאחרונה</title>
 		<link>https://www.geektime.co.il/palo-alto-networks-acquires-beacon-security/</link>
 					<comments>https://www.geektime.co.il/palo-alto-networks-acquires-beacon-security/#comments</comments>
@@ -45,7 +84,7 @@
 					<description><![CDATA[<p>ענקית הסייבר האמריקאית Palo Alto Networks השלימה את הרכישה של הסטארטאפ הישראלי Beacon Security. דבר הרכישה לא פורסם, ועל פי הערכות בענף, סכום העסקה מסתכם בעשרות מיליוני דולרים. הפלטפורמה שפיתחה ביקון מאפשרת לסוכני אבטחה ייעודיים להצליב מידע ממקורות שונים כדי לזהות תנועה רוחבית, מתקפות המואצות באמצעות AI ושיטות פעולה חדשות של תוקפים (TTPs). לצד הסוכנים [&#8230;]</p>
 <p>The post <a href="https://www.geektime.co.il/palo-alto-networks-acquires-beacon-security/">פאלו אלטו רוכשת סטארטאפ ישראלי שנחשף לאחרונה</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<div id="attachment_597597" style="width: 1034px" class="wp-caption aligncenter"><img fetchpriority="high" decoding="async" aria-describedby="caption-attachment-597597" class="size-large wp-image-597597" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-1024x682.jpg" alt="" width="1024" height="682" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-1024x682.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-768x512.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-1536x1024.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-793x529.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo.jpg 1874w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597597" class="wp-caption-text">מקור: Beacon</p></div>
+										<content:encoded><![CDATA[<div id="attachment_597597" style="width: 1034px" class="wp-caption aligncenter"><img decoding="async" aria-describedby="caption-attachment-597597" class="size-large wp-image-597597" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-1024x682.jpg" alt="" width="1024" height="682" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-1024x682.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-768x512.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-1536x1024.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo-793x529.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Team-photo.jpg 1874w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597597" class="wp-caption-text">מקור: Beacon</p></div>
 <p>ענקית הסייבר האמריקאית Palo Alto Networks השלימה את הרכישה של הסטארטאפ הישראלי Beacon Security. דבר הרכישה לא פורסם, ועל פי הערכות בענף, סכום העסקה מסתכם בעשרות מיליוני דולרים.</p>
 <p>הפלטפורמה שפיתחה ביקון מאפשרת לסוכני אבטחה ייעודיים להצליב מידע ממקורות שונים כדי לזהות תנועה רוחבית, מתקפות המואצות באמצעות AI ושיטות פעולה חדשות של תוקפים (TTPs). לצד הסוכנים המוכנים, צוותי אבטחה וגורמים נוספים בארגון יכולים לבנות על גבי Beacon סוכנים ותהליכי עבודה משלהם באמצעות תשתית AI פתוחה (open harness), בלי להקים תשתית מאפס ובלי להינעל בתוך מערכת סגורה.</p>
 <p>ביקון הוקמה ב-2024 על ידי גל טל-הוכברג (מנכ&quot;ל), אור מתתיה (CPO) ועידו ישראלי (CTO). שלושת המייסדים הם בוגרי יחידות 8200 ו-81, וטל-הוכברג היה ממייסדי HiredScore, שנמכרה ל-Workday תמורת 520 מיליון דולר, ושימש גם Group CTO ב-Team8. החברה <a href="https://www.geektime.co.il/flash/beacon-security-13m-seed-ai-agents/">נחשפה ביולי האחרון עם גיוס סבב Seed בהיקף 13 מיליון דולר</a> בהובלת קרן Notable Capital ובהשתתפות Holly Ventures, AlphaDrive Ventures, SVCI ו-Jefferies Family Office לצד למעלה מ-60 יזמים ומנהלי אבטחת מידע, בהם מייסדים מ-Talon, Descope, Gem Security, Dig Security ו-Cider Security.</p>
@@ -116,7 +155,7 @@
 					<description><![CDATA[<p>רבים מכירים את התחושה של המתנה אינסופית במסדרון של בית החולים, בזמן שברקע לוח הזמנים של המחלקה קורס בגלל בלת&#34;מ של הרגע האחרון או עומס צפוי-לא-צפוי. הסטארטאפ הישראלי Opmed.ai מגייס עכשיו 30 מיליון דולר כדי להכניס סוכני AI למרכז העצבים של בתי החולים &#8211; ולנהל את הכאוס בזמן אמת בלי להחליף את המערכות הקיימות. איש [&#8230;]</p>
 <p>The post <a href="https://www.geektime.co.il/opmed-raises-30m-series-b/">הסטארטאפ הזה גייס 30 מיליון דולר כדי לפתור את הכאוס בבתי החולים</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
 ]]></description>
-										<content:encoded><![CDATA[<div id="attachment_597412" style="width: 1034px" class="wp-caption aligncenter"><img decoding="async" aria-describedby="caption-attachment-597412" class="size-large wp-image-597412" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-1024x486.jpg" alt="" width="1024" height="486" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-1024x486.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-300x143.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-768x365.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-1536x730.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-793x377.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb.jpg 2000w" sizes="(max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597412" class="wp-caption-text">צילום: דוד גרב</p></div>
+										<content:encoded><![CDATA[<div id="attachment_597412" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-597412" class="size-large wp-image-597412" src="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-1024x486.jpg" alt="" width="1024" height="486" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-1024x486.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-300x143.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-768x365.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-1536x730.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-793x377.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb.jpg 2000w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-597412" class="wp-caption-text">צילום: דוד גרב</p></div>
 <p>רבים מכירים את התחושה של המתנה אינסופית במסדרון של בית החולים, בזמן שברקע לוח הזמנים של המחלקה קורס בגלל בלת&quot;מ של הרגע האחרון או עומס צפוי-לא-צפוי. הסטארטאפ הישראלי Opmed.ai מגייס עכשיו 30 מיליון דולר כדי להכניס סוכני AI למרכז העצבים של בתי החולים &#8211; ולנהל את הכאוס בזמן אמת בלי להחליף את המערכות הקיימות.</p>
 <h2>איש צוות חסר? קבלו לו&quot;ז חדש</h2>
 <p><a href="https://gkt.me/opmed_ai">Opmed</a> מפתחת מערכת לניהול פעולות ושירותים עבור מערכות בריאות, שמתכננת ומעדכנת בזמן אמת את לוחות הזמנים והתוכניות התפעוליות. המערכת מתבססת על המידע הרב שארגוני הבריאות אוספים ממילא, ומפעילה מספר סוכני AI הפועלים בתחומים כמו חיזוי ביקושים, תכנון כוח אדם והקצאת משאבים. כך, התובנות ותוכניות העבודה מתעדכנות כל העת בהתאם למה שקורה בפועל בשטח.</p>
@@ -1167,48 +1206,6 @@
 					
 					<wfw:commentRss>https://www.geektime.co.il/edelbyte-raises-70m-ex-microsoft-data-startup-edelbyte/feed/</wfw:commentRss>
 			<slash:comments>3</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>&#034;בלי המפתחות הכל מושבת&#034;: היזמים שמאחורי Zerto חושפים סטארטאפ חדש עם סבב סיד גדול במיוחד</title>
-		<link>https://www.geektime.co.il/dreeze-raises-33m-seed-funding-cloud-recovery/</link>
-					<comments>https://www.geektime.co.il/dreeze-raises-33m-seed-funding-cloud-recovery/#comments</comments>
-		
-		<dc:creator><![CDATA[יניב אביטל]]></dc:creator>
-		<pubDate>Tue, 10 Nov 2026 15:00:37 +0000</pubDate>
-				<category><![CDATA[גיוסי הון ואקזיטים]]></category>
-		<category><![CDATA[כללי]]></category>
-		<category><![CDATA[סטארטאפ והון סיכון]]></category>
-		<category><![CDATA[דריז]]></category>
-		<category><![CDATA[Dreeze]]></category>
-		<category><![CDATA[זיו קדם]]></category>
-		<category><![CDATA[סטארטאפ]]></category>
-		<category><![CDATA[DevOps]]></category>
-		<category><![CDATA[zerto]]></category>
-		<category><![CDATA[עודד קדם]]></category>
-		<category><![CDATA[גיוס הון]]></category>
-		<guid isPermaLink="false">https://www.geektime.co.il/?p=595328</guid>
-
-					<description><![CDATA[<p>האחים זיו ועודד קדם הם לא שמות חדשים בהייטק המקומי, אבל עכשיו, אחרי שהקימו ומכרו את Kashya ל-EMC ואת Zerto ל-HPE, הם חוזרים כעת לסיבוב נוסף, הפעם עם סטארטאפ חדש בשם Dreeze. היום (ג') יוצאת החברה ממצב Stealth עם גיוס סיד חריג בהיקפו של 33 מיליון דולר. את הסבב הובילו הקרנות האמריקאיות Norwest ו-Bessemer Venture Partners, [&#8230;]</p>
-<p>The post <a href="https://www.geektime.co.il/dreeze-raises-33m-seed-funding-cloud-recovery/">&quot;בלי המפתחות הכל מושבת&quot;: היזמים שמאחורי Zerto חושפים סטארטאפ חדש עם סבב סיד גדול במיוחד</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></description>
-										<content:encoded><![CDATA[<div id="attachment_595332" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-595332" class="size-large wp-image-595332" src="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Dreeze-Team-credit-Doron-Letzter-1024x683.jpg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Dreeze-Team-credit-Doron-Letzter-1024x683.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Dreeze-Team-credit-Doron-Letzter-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Dreeze-Team-credit-Doron-Letzter-768x512.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Dreeze-Team-credit-Doron-Letzter-1536x1024.jpg 1536w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Dreeze-Team-credit-Doron-Letzter-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Dreeze-Team-credit-Doron-Letzter-793x529.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Dreeze-Team-credit-Doron-Letzter.jpg 1620w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-595332" class="wp-caption-text">צוות Dreeze. תמונה: Doron Letzter</p></div>
-<p>האחים זיו ועודד קדם הם לא שמות חדשים בהייטק המקומי, אבל עכשיו, אחרי שהקימו <a href="https://www.geektime.co.il/insider-emc-israel/">ומכרו את Kashya ל-EMC</a> <a href="https://www.geektime.co.il/zerto-acquired-by-hpe-for-374-m/">ואת Zerto ל-HPE</a>, הם חוזרים כעת לסיבוב נוסף, הפעם עם סטארטאפ חדש בשם <a href="https://gkt.me/dreeze">Dreeze</a>. היום (ג') יוצאת החברה ממצב Stealth עם גיוס סיד חריג בהיקפו של 33 מיליון דולר. את הסבב הובילו הקרנות האמריקאיות Norwest ו-Bessemer Venture Partners, בהשתתפות קרן Claltech.</p>
-<p>יחד עם אבי רייכל (לשעבר CIO ב-Zerto וסמנכ&quot;ל מערכות מידע באמדוקס), מנסים האחים קדם לפתור את אחד הכאבים הגדולים של אנשי ה-DevOps וצוותי ה-IT בעידן הענן: אפליקציות שקורסות בגלל מתקפת סייבר או כשל מערכתי &#8211; ופשוט לא מצליחות לקום מחדש. אבל למה זה בעצם קורה? לדברי זיו קדם, שותף-מייסד ומנכ&quot;ל Dreeze, פתרונות הגיבוי המסורתיים עשו בדיוק את מה שהבטיחו, אבל הם פשוט נבנו לעולם אחר &#8211; העידן של מכונות וירטואליות. שם, ברגע ששחזרת את המכונה, האפליקציה חזרה איתה. בענן של היום, סביבת Cloud-Native מפוזרת על פני מאות ואלפי שירותים שונים שתלויים זה בזה. &quot;המידע יחזור, אבל האפליקציות יישארו מושבתות&quot;, הוא מסביר.</p>
-<h2>הטכנולוגיה מאחורי הקלעים: לא רק הדאטה, גם ה-Secrets</h2>
-<p>במקום עוד כלי גיבוי קלאסי, הפלטפורמה של Dreeze פועלת כ-SaaS ומתחברת לחשבונות הענן של הלקוח עם הרשאות Read-only בלבד, ללא התקנת Agents. המערכת סורקת את הסביבה כפי שהיא רצה בפועל, וממפה באופן שוטף אילו משאבים שייכים לאיזו אפליקציה ואת התלויות ביניהם &#8211; החל מהגדרות רשת, זהויות והרשאות, ועד מפתחות הצפנה ו-secrets. כל זה מגובה לתוך כספת ארגונית שלא ניתנת לשינוי ויושבת בתוך חשבון הלקוח עצמו, כדי שהדאטה לא ייצא החוצה.</p>
-<div id="attachment_595333" style="width: 1034px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" aria-describedby="caption-attachment-595333" class="wp-image-595333 size-large" src="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Ziv-Kedem-Avi-Raichel-Oded-Kedem-credit-Doron-Letzter-1024x683.jpg" alt="" width="1024" height="683" srcset="https://cdn.geektime.co.il/wp-content/uploads/2026/11/Ziv-Kedem-Avi-Raichel-Oded-Kedem-credit-Doron-Letzter-1024x683.jpg 1024w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Ziv-Kedem-Avi-Raichel-Oded-Kedem-credit-Doron-Letzter-300x200.jpg 300w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Ziv-Kedem-Avi-Raichel-Oded-Kedem-credit-Doron-Letzter-768x512.jpg 768w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Ziv-Kedem-Avi-Raichel-Oded-Kedem-credit-Doron-Letzter-398x265.jpg 398w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Ziv-Kedem-Avi-Raichel-Oded-Kedem-credit-Doron-Letzter-793x529.jpg 793w, https://cdn.geektime.co.il/wp-content/uploads/2026/11/Ziv-Kedem-Avi-Raichel-Oded-Kedem-credit-Doron-Letzter.jpg 1536w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><p id="caption-attachment-595333" class="wp-caption-text">מייסדי Dreeze. תמונה: Doron Letzter</p></div>
-<p>כדי להבין עד כמה תמונת המצב הנוכחית שבורה, קדם משתף אותנו בסיפור מהשטח על מפיץ גדול שנפגע ממתקפת כופר. לדבריו, החברה נאלצה לבסוף לשלם לתוקפים, כי &quot;אחת הסיבות המרכזיות שהוא לא הצליח לחזור לפעילות הייתה שמפתחות ה-KMS שלו מעולם לא גובו. אף אחד לא חשב שצריך לגבות אותם. הדאטה היה שם, אבל בלי המפתחות לא היה אפשר להשתמש בו&quot;.</p>
-<p><strong>איך בפועל המערכת פותרת את &quot;בלגן ההתאוששות&quot; כשהגרוע מכל קורה וצריך להקים את הסביבה מחדש?</strong></p>
-<p><strong>קדם:</strong> &quot;Dreeze בונה אוטומטית תוכנית שחזור מתוך מפת התלויות ומחזירה את כל הרכיבים בסדר הנכון: קודם רשת, אחר כך מפתחות והרשאות, ורק אז השירותים שתלויים בהם. כך האפליקציה עולה כשהיא עובדת, ולא רק הדאטה שלה. אפשר להריץ את אותה תוכנית גם כבדיקה בסביבה מבודדת, בלי לגעת בפרודקשן, ולקבל הוכחה שהשחזור באמת עובד עוד לפני שקורה אירוע אמיתי&quot;.</p>
-<h2>על התחרות מול Eon</h2>
-<p>דריז פועלת בתחום שבו פעיל גם <a href="https://www.geektime.co.il/tag/eon/">Eon</a>, אחד הסטארטאפים הישראלים המדוברים בשנים האחרונות, שגייס מאז הקמתו כחצי מיליארד דולר <a href="https://www.geektime.co.il/eon-is-raising-new-mega-round/">על פי שווי של 4 מיליארד דולר</a>. אנחנו מתעניינים בהבדלים בין החברות ובמוצרים שהן מציעות, ולמרות שקדם לא רוצה להתייחס ישירות לטכנולוגיות של חברות אחרות, הוא מסביר שלמרות ששני המוצרים עוסקים בגיבוי, החברות מתמקדות בכיוונים שונים: &quot;המוצר של Eon הוא מוצר גיבוי שמתמקד בשחזור מידע עם התמקדות בלתת לחברות להשתמש במידע שבגיבויים. המוצר של Dreeze הוא מוצר גיבוי והתאוששות שממוקד ביכולת לא רק לשמור ולשחזר מידע, אלא גם ביכולת להחזיר את כל האפליקציות לחיים, כך שהארגון חוזר לעבודה תקינה&quot;. לדברי קדם, הם רואים קשיים גדולים אצל הלקוחות ביכולת להתאושש רק על בסיס המידע הקיים, ולכן בחרו בחברה &quot;להתמקד בלעזור להם להחזיר את העסק לעבודה תקינה ורגילה אחרי אירוע&quot;.</p>
-<p>The post <a href="https://www.geektime.co.il/dreeze-raises-33m-seed-funding-cloud-recovery/">&quot;בלי המפתחות הכל מושבת&quot;: היזמים שמאחורי Zerto חושפים סטארטאפ חדש עם סבב סיד גדול במיוחד</a> appeared first on <a href="https://www.geektime.co.il">גיקטיים</a>.</p>
-]]></content:encoded>
-					
-					<wfw:commentRss>https://www.geektime.co.il/dreeze-raises-33m-seed-funding-cloud-recovery/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
 		
 		
 			</item>
